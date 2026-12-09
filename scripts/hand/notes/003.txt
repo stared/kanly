@@ -1,0 +1,12 @@
+㕣㝵䍃䏍䒑丂丆: Klee One has no glyph for these seven (ruler.py and tools2.py fail: glyph is None; the blue outline in the picture is not Klee One), so no ink could be read; the lines are the placement info.mjs gives, cleaned by hand (one segment a movement, junctions to middle lines, marks, free ends of ㇐ about 2 longer as in 一 丁) and are unchecked against ink.
+㕣: box marks (㇑h, ㇕+, ㇐^ with the bottom sticking out right) assumed from Klee One's 口, not seen.
+㝵: ㇚ marked ^ and started on the middle of the upper long ㇐ (the given line began 3 below it); it may instead start free below, or cross.
+㝵: 日 marks (㇑h, ㇕+, middle ㇐+, bottom ㇐^ sticking out to 90.5) assumed; the given ㇕ had a stray leftward tail which I dropped.
+䍃: ㇇ marked ^ (starts in the first ㇒) and the upper ㇐ marked ^ (starts in the second ㇒): guessed from the given starts lying half a width off those strokes.
+䍃: middle ㇑ marked + and run down to the bottom of ㇄ (given end was 3.8 above its middle); ㇄ marked | ending on the right ㇑: both guessed.
+䏍: 月 left side is kind ㇑ (not ㇓), marked h; both inner ㇐ marked + although the given lower one stopped 3 short of the right side.
+䏍: end of ㇜ lengthened by 2 toward the dot; whether it touches the dot is unknown.
+䒑: ㇒ marked | and run to the middle of ㇐ (given end was 3.7 above it); could be a free end just touching.
+丂: ㇉ marked ^, started on the middle of ㇐; the long down-sweep and hook shaped after 万's ㇆, not seen.
+丁: ㇚ shows side +1.5 at one check point right at the hook's corner (the corner's ink is wider than the stroke); the picture fits.
+七: ㇄ written as vertical, corner arc, then one long arc for the bottom (which bows down and rises to the right); the bottom arc may be up to 0.5 low near x 88.

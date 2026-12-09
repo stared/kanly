@@ -1,0 +1,7 @@
+仰 ㇙ (stroke 4): Klee One's upward flick begins left of the upright (ink to x 32.5 at y 79), a pointed foot; the corner is put where the two middle lines meet (43.6,76.4), so that foot is not drawn.
+仰 ㇒ (stroke 3): marked | ending on the head of the ㇙; its tip may instead be free, the ink pokes 0.7 past the upright's left edge.
+仰 ㇆/㇑ (strokes 5, 6): taken as a box corner (㇑ h, ㇆ ^ starting on the upright's middle); the hook corner set at 91.4,77.8, inside the ink's outer tip (90.5,80).
+会 ㇜ (stroke 5): the foot is pointed to the left (ink to x 18 at y 97) beyond where the middle lines meet (30.6,96.5); that point is not drawn. Marked + : starts on the second ㇐, ends inside the dot (stroke 6).
+任 ㇑ (stroke 5): marked + , setting off from inside the ㇒ above and ending on the bottom ㇐.
+伎 ㇇ (stroke 5): tools2 shows +1.8 at the corner sample only; corner at 87.2,54.7 by the meeting of middle lines.
+All 亻: tools2 shows about -1 to -1.5 at the middle sample of the ㇒, where the upright joins and widens the ink; left as is.

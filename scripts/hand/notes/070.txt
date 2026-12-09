@@ -1,0 +1,6 @@
+尸 尺 尻 尼 尽 尾: the 尸 top is written as in 月 (㇒ h, ㇕ + starting on the ㇒ middle line, ㇐ ^); in Klee the head of ㇒ shows about 2 units above the top stroke and in 尸 the ㇕ pokes ~0.7 left of it, so `v`-like readings are possible
+尹 ㇕: marked | (free start at the left, right side ends on the lower ㇐, which sticks out past it); the upper long ㇐ just crosses
+尭 strokes 4 and 5 (kind ㇑): slanted uprights from above the long ㇐ down to the bottom ㇐, both marked |; info's rough line for stroke 4 had a spurious extra leg, ignored
+就 ㇚ hook: Klee's hook is nearly straight; one sample still 1.0 off the ink's middle near the turn
+尺 尽 ㇏ end: tools2 shows the last sample 0.8-1.2 to the side while the picture shows the brush end poking out on the other side; left as a compromise
+尾 ㇟: marked ^ (starts inside the ㇒ above it, at its middle line)

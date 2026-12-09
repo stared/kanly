@@ -1,0 +1,10 @@
+匀 stroke 3 (kind ㇔): in Klee One it is a level stroke 39 long with a slanted head, not a dot; kind kept, start put at the ink's edge (28.4), not half a width in.
+匀 ㇀ and 北 ㇀: Klee One's head is a slanted cut wider than the body; the round start of the brush cannot fill its upper corner, start placed about 1-2 inside the edge.
+包 ㇐ and ㇟: the upright of ㇟ shows its head 4 above ㇐, so ㇟ is marked h and ㇐ is ^ starting on the upright's middle line, though ㇐ is drawn first; ㇕ ends on ㇐ (|), which sticks out 2 past it.
+匂 ㇒ and 匕 ㇒ and 北 ㇒: marked | as they end in the upright of ㇟, which is drawn after them.
+匊: the machine-laid lines of info.mjs are far from Klee One (its 米 is centred at x 48, not 65); all strokes placed from the ruler. Strokes 7 ㇒ and 8 ㇔ are marked ^, starting inside the crossing of ㇐ and ㇑ (stroke 8 on the upright at y 66).
+匊 stroke 4 (㇒, upper right dot of 米): written as one Q through the wide head; the head's upper lobe is not fully covered.
+匚 匠 ㇗: in Klee One the upright goes on about 10 below the bottom line (to y 104-105) as a stub; one ㇗ with its corner where the middle lines meet cannot show it, so the stub is left undrawn.
+匚 匠 top ㇐ and ㇗: the upright's head shows 2-3 above the top line, so ㇗ is marked h and the top ㇐ is ^ starting on the upright's middle line, though ㇐ is drawn first.
+北 ㇑ (stroke 2): marked | with its end on the middle line of ㇀, which is drawn after it.
+勿 匀 匂 包 匊 first ㇒: tools2 still shows +0.8 at one or two places near the thin tip; in the picture the stroke lies on the ink.

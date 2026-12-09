@@ -1,0 +1,14 @@
+壳: Klee One has no glyph (ruler and tools2 fail); written from the ink of the left part of 殻 in Klee One, the place info.mjs gives; not checked by tools2, the picture's blue outline is another font.
+壴: Klee One has no glyph; written from the ink of the part under 广 in 廚 in Klee One (same place as info.mjs); unchecked by tools2; there the last ㇐ rises to the right and starts with a heavy head, written as one Q; ㇒ marked | (it ends on that ㇐), the dot left free.
+夅: Klee One has no glyph; written from the ink of the right part of 降 in Klee One; unchecked by tools2; the tip of ㇇ runs into 阝 in 降, so its end (38,58.8) is a guess to about 1 unit.
+夆: Klee One has no glyph; written from the ink of the part under 山 in 峯 in Klee One; unchecked by tools2; the start of ㇒ (47,30) touches 山's bottom stroke there, so its top is uncertain by about 1 unit.
+复: Klee One has no glyph; written from the ink of the right part of 履 in Klee One; unchecked by tools2; the top of the first ㇒ touches 尸's ㇐ there, its start (62.6,30.8) is uncertain by about 1 unit.
+壳 ㇒ of 几: marked h (its head shows above the ㇈, which is ^), as 月 in the brief; ㇔ of 冖 h and ㇖ ^ likewise.
+変 stroke 1: kind ㇚, but Klee One shows a plain upright with no hook (info's hook to the right has no ink); written as one straight segment ending on the ㇐.
+変 stroke 4 ㇚: the hook is written as a straight segment from the corner (64.4,57.5); the ink's corner is a little rounded (side +1.0 there).
+夋 ㇜: the level part starts in Klee One with a head about 12 units left of the turn (ink to x 21 at y 32-38); the corner is where the middle lines meet (33.3,35), so that head is not drawn; marked | as the end runs into the dot.
+夋 ㇟ and 夌 ㇄: Klee One shows no upward hook at the end of ㇟, only a rounded turn and a level run; both written with a small arc at the turn (tools2 side -1.0 / -0.8 there).
+夋 third stroke ㇒: starts free just under the ㇜ (gap of about 2 in the ink), no mark.
+夏 second stroke ㇒: marked V and started 1 below the ㇐'s middle line, as the ㇒V of 道 in the examples; tools2 shows +2.2 at its start; could be ^ instead.
+夏, 复 the ㇒ under the box: its head touches the box's bottom stroke from below (no gap, no overlap); left unmarked with a free start.
+夂 変 夋 夌 复 夏 ㇇: the corner is put where the two middle lines meet, 1.5-3 units inside the ink's outer corner (tools2 side about -1.0 at the start is the junction with the ㇒).

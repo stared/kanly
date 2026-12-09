@@ -1,0 +1,9 @@
+宀 (all ten): left dot written ㇔h and the roof ㇖^ starting inside it, top ㇑| ending on the roof; the dot's head in Klee One reaches about 1 unit above my start.
+家 ㇁: body and hook written as two curves (hook is bowed, not straight); corner at the bottom may sit 0.5-1 off.
+家 ㇒ (9th, upper right): ends inside ㇁ (mark |); start-of-stroke offset 0.8 remains.
+宿 ㇔ (7th, the stroke of 白): written ㇔+ as a slightly bent line from the long ㇐ to the box top; tools show +2.0/+1.2 at its head where it merges with ㇐.
+宴 ㇛: starts in the bottom of 日 (mark ^); first leg is slightly bowed but written straight, offsets about 1 near the head.
+宴 ㇒ (9th): its head does not show above the long ㇐, so written ^ from the middle of ㇐ although ㇐ is drawn after it.
+密 ㇃: one curve plus hook; tools show -2.0 at the corner where the hook is thick, picture looks right.
+寂 ㇑ (4th) is written ending on the long ㇐ (|) and ㇚ (7th) starting in it (^): in Klee One the two form one continuous upright.
+寉 ㇐ (9th, 10th): right ends are free tips (^), short thin tips past x=85.

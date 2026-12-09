@@ -1,0 +1,14 @@
+償 stroke 2 (㇚): Klee One shows a plain upright with no hook (one width to y 105); kind kept as given, written as one straight line, so the brush thins it towards the bottom; the kind should be ㇑.
+優 stroke 2 (㇚): same as 償: no hook in Klee One, written as one straight line, the brush thins it; the kind should be ㇑.
+優 stroke 5 (㇑H) and 6 (㇕+): the box has no bottom stroke of its own; both sides run down into the horizontal of ㇖ (stroke 10), so both are marked as ending on it although it is drawn later.
+像 stroke 10 (㇁): written as an arc, then a straight line down, then the hook (three segments): one arc could not follow the bend at the top and the straight lower part within 1 unit.
+像 stroke 4 (㇇+): start put on the middle line of stroke 3, end on the top of the box; the corner at 80.3,19.6 is read off a thick blob, may be 0.5 off.
+僕 stroke 9 (㇒V) and 億 stroke 6 (㇒V): head shows just under the horizontal above; start placed about 1 unit under that stroke's middle line as in 道; tools2 prints x at the start of the 僕 one.
+僕 stroke 8 (㇔) and 億 stroke 5 (㇔): the dot's head touches the underside of the horizontal above; written as free starts, not ^.
+儀 stroke 13 (㇂): its head is detached from the horizontal above by about 1 unit, so the start is free (no mark); corner before the hook at 97.6,102.6 is read off a thick blob.
+儀 stroke 12 (㇀): written as one Q arc, the ink sags about 0.9 below a straight line.
+億 stroke 13 (㇃) and 優 stroke 12 (㇃): arc, straight bottom, hook; tools2 shows -2.5 / -1.2 on the bottom just before the corner where the hook's ink merges; left as read from the ruler.
+僚 stroke 7 (㇒|) and stroke 6 (㇔|): both taken to end on the neighbouring sweep (㇏ and ㇒); the tips only just touch in Klee One, they may be free ends.
+儒 strokes 7-10 (four ㇔): flat dots, starts half a width in; Klee One's heads show about 2.3 units of ink before the start, more rounded than the brush draws.
+儒 stroke 12 (㇒+) and 優 stroke 4 (㇒+): short strokes between a horizontal and the top of a box; start moved a little below the horizontal's middle line in 儒 so the head does not poke out above it.
+All 亻: the upright starts inside the left sweep (^) at y 36.5-39, chosen so no white shows at the junction; the starts of the sweeps show +0.8..+1.5 at the first sample because of the slanted head.

@@ -1,0 +1,6 @@
+尃: Klee One has no glyph for it (ruler.py fails, the picture shows only placeholder boxes), so no ink could be read; the lines are the layout from info.mjs tidied by hand (dot ㇔ of the upper right and the ㇆ without a hook are guesses), not checked against anything.
+射 ㇀|: taken to end on the right side of 身 (x 44.9); the ink runs on into the ㇒ that starts right of it, so where the ㇀ really stops cannot be seen.
+射 ㇑H / 将 ㇀| / 封 ㇀: the round start of the brush sticks out a little left of Klee One's slanted head; starts were moved in 1.5-2.5 units from the edge of the ink to lessen it.
+専 ㇚: starts touching the lower edge of the box's bottom stroke (y 62.5 against 62.2); written with a free start, could be ^.
+寺 ㇚, 寿 ㇚: start a few units below the long ㇐ above (a clear gap in the ink), written free, not ^.
+尉 ㇕|: Klee One has a small head rising above the upper left corner where ㇕ and ㇒ meet; ㇕ written with a free start on the top line and ㇒ as ^ from inside it.

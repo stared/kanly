@@ -1,0 +1,8 @@
+壊 ㇙: Klee One has a foot 13 units left of the upright at the bottom (x41-55, y about 100), the lift setting off from there; written as upright + lift from the corner (54.4,98.2), so the foot is not covered.
+壌 ㇙: same foot left of the upright (x41-55, y about 101); corner at (54.9,99.4), foot not covered.
+壊 ㇒ and ㇏ of 衣: both leave the ㇐ near (63,64-68); ㇏ written as ^ setting off at (63.6,68.3) inside the ㇒, the exact point is a guess as the two inks merge.
+壌 ㇒ and ㇏ of 衣: same, ㇏ ^ from (64.2,72.3); inks merge there.
+声 ㇒: its head shows above the box top at the left, so ㇒ is h (free start at 26.5,48.3) and ㇕ is + starting inside it, though ㇕ is drawn first.
+壁 ㇔ of 立: left free; its tip only touches the top edge of the ㇐ below (could be |).
+壊 short ㇑ under 罒: start left free at (67,53.2), though it touches the bottom of the box; could be v.
+㇀ in 壇 壊 壌 壮: start set about 1.5 inside the ink's left edge, as the brush's round start poked out past Klee One's.

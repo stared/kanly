@@ -1,0 +1,9 @@
+巜: Klee One has no glyph for it (ruler.py and tools2.py fail: glyph is None; the blue outline in the picture is a fallback font) - both ㇛ drawn free-hand in the style of the 巛 of 巡, full height, not measured against any ink; width 5.3 is info's default.
+巡 ㇛ x3: each half written as one slight arc (Q) because the ink bows about 1 unit; the corner point is read from the rounded ink, sure to about 0.7.
+巡 ㇋: the two small turns copied in shape from the example 道 and shifted to this ink; tools2 shows it within 0.8, the end goes into ㇏ (4.2 of ink ahead).
+巧 ㇀: start moved 1.3 in from the ink's edge (ink ahead of start 1.8), because the round start of the brush poked out of the slanted cut of Klee One.
+巧 ㇉: the bottom corner where the hook turns (81.3,101.9) is an estimate inside a blob of ink; the outline pokes out a little past the brush there.
+己 ㇐: marked h (㇟ sets off from its head, marked ^); the head of Klee One has a small tip above the line at the upper left that the brush does not draw.
+己 ㇟: the rounded lower right corner is tighter in my line than the ink by up to 0.8 (tools2 -0.8 at one place).
+差 ㇒ (2nd stroke): ends on the third stroke right beside where the upright starts, so tools2 shows 8.5 of ink ahead of its end; this is as meant.
+州 巣 差 ㇔: start set half a width in from the top of the ink, so the outline shows above the brush at the head of each dot.

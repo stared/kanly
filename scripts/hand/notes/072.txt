@@ -1,0 +1,8 @@
+屰: Klee One has no glyph (ruler.py and tools2.py fail on it; the blue outline in a2.png is another font), so nothing was measured; the lines are the info.mjs layout tidied by hand (second ㇒ and ㇗ ended on middle lines, last ㇒ made one arc from the ㇐), small and left of centre as given, unchecked against ink.
+履 strokes 1 and 3 (尸): the ㇒ is written as the free head (h) rising above the corner and the ㇕ as setting off from inside it (+), as the ink shows at the upper left, although the ㇕ comes first in the order.
+履 stroke 6 (㇑ of 彳): its head is hidden in the second ㇒ (^); in Klee One the head shows a little to the right of the ㇒.
+岡 stroke 6 and 岸 stroke 1: kind ㇚ is given, but Klee One shows a plain upright with no hook (the middle of 山) that ends on the ㇄; written as one straight segment ending on it.
+岡 stroke 3 (㇔): end placed 0.8 before the tip of the ink, because the drawn dot already reaches past the outline there.
+岸 strokes 4 and 5 (厂): the ㇒ written as the free head (h) and the ㇐ as setting off from inside it (^); the ㇒ head rises about 2.5 above the ㇐.
+岳 strokes 1 and 2: the ㇒ ends in the head of the ㇑ (|); the corner of the ink there pokes out a little at the upper left, which the lines do not show.
+岐 stroke 7 (㇏): starts free just under the ㇇ (a gap of ink at x 56-58, y 59.5-62), not on it.

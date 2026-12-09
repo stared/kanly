@@ -1,0 +1,7 @@
+依 ㇙: Klee One's rising stroke sets off with a head about 13 units left of the upright's foot (ink at x 40-52, y 96-102); the line turns where the two middle lines meet (53.4,96.4), so that head is not covered.
+依 ㇏: marked ^ with its start at (62.5,43) on the right edge of ㇒, not on ㇒'s middle line; the head only touches ㇒ in Klee One.
+侯 ㇒ (fifth stroke): marked v, starting just under ㇐ at (54.6,39.3); it touches ㇐ from below with a slanted head, ^ may be the better mark.
+係 first ㇜: the return stroke's head shows about 6 units left of the turn (ink at x 44-50, y 35-40), not covered; its end is marked as ending on the second ㇜ (+), though in Klee One it is a dot-like end that only touches it.
+係 second ㇜: the level part sets off with a head left of the turn (ink from x 36.8, turn at 47.6,67.9), not covered; its right end is put on the middle of ㇔ (|), the ruler cannot tell where it stops inside ㇔.
+便 ㇏: Klee One has a nearly level lead-in (x 34-47) before the sweep; written as one C, up to 0.8 off the middle there.
+侮 ㇛ and ㇆: the right side of ㇆ is written as one arc with the hook as its own segment; ㇛ left side as one slight arc; kinds kept.

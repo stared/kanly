@@ -1,0 +1,9 @@
+亩: Klee One has no glyph for it (ruler and tools2 fail); written from the left part of 畝 in Klee One, which the given strokes match; checked as 畝 (alt.txt, c.png), not against 亩 itself
+亥 ㇜: in Klee One the second part of the stroke starts with a head about 9 units left of the corner (ink out to x 26 at y 46-49); the line has a plain corner at 36.8,52.1, so that head is not drawn
+亥 ㇜: marked + (starts in the horizontal, ends on the first sweep at about 51,62.6); the first part is an arc because the ink leaves the horizontal upright
+享 ㇁: marked ^ (starts in the end of the hook of ㇖), but its head shows about 1.5 above that hook, so v may be meant
+享 ㇖: the hook is a C, its corner 2 units inside the ink's tip; tools2 shows +1.5 at the corner
+亭 ㇖: start left free (it sticks out 2-3 units left of the dot ㇔ it crosses), no mark
+亭 ㇔: the left stroke is long (27 units) and straight, more a short upright stroke than a dot; kind kept
+亶 ㇐ (11th, middle of the lower box): marked +, its right end taken to lie in the right side
+今, 介 ㇏: the end is a blunt foot; the last quarter of the arc may be up to 1 unit off

@@ -1,0 +1,8 @@
+出 stroke 1 (㇚): Klee One shows a plain vertical with no hook, ending on the bottom stroke; kind kept, written as one straight segment with `|`, and the brush thins its lower part as if it were a hook.
+凸 凹 出 凶 凵 ㇄: in Klee One the left side runs 4 to 10 units below the bottom stroke (a spur under the corner); the corner is put where the two middle lines meet, so the spur is not drawn.
+凸 strokes 3 and 5, 凹 strokes 3 and 5: the upper right corner looks like one ㇕ corner; the horizontal is ended (`+`) and the right side started (`^`/`+`) at the same corner point, not sure which of the two owns the corner.
+凸 stroke 1 (㇐): its left end lies under the head of the left side (stroke 4), marked `^` though it is drawn first; stroke 4 marked `h`.
+処 stroke 3 (㇏): its head touches the right flank of the first ㇒ and partly shows beside it; marked `^`, could be `v`.
+凝 stroke 9 (㇔ under 矢): its head merges with the ㇒ beside it; marked `^`, start put near that stroke's right edge, not on its middle line.
+凝 stroke 10 (㇇): its tail is ended on the dot below it (`|`) at the crossing of the two middle lines; the two run together there, so the point is approximate.
+凍 凝 ㇀: Klee One's foot is wide and slanted; the start is placed slightly inside the ink so the round start does not poke out below.

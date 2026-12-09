@@ -1,0 +1,6 @@
+初 ㇒ (4th) and ㇔ (5th): in Klee One the dot sets off from the upright (29.5,55.4) and the short sweep ends on the dot at about (38,60), not on the upright; marked ㇒| and ㇔^ accordingly, junction read with ruler step 1 only.
+切 ㇟: Klee One's shape is an upright with a rounded turn to a level line (no hook up); kind kept, corner written as a small C as in the example 化.
+列 ㇇: taken as setting off from inside the ㇒ (marked ^); its corner sample shows +1.5 in tools2, the corner point (53.2,42.5) may need the fitter.
+列 ㇔: ends on the sweep of ㇇ (marked |); end point at the sweep's middle is estimated, about (39.1,71).
+All ㇆ and ㇚ hooks (刀 刃 分 切 初 刂 刈 刊 刑 列): hook written as one straight segment; Klee One's hook has a slight belly on the lower side that the brush does not fill.
+Free dots (刃 刈 列 初 first ㇔): start set half a width in as the brief says; the picture shows Klee One's round head reaching about 2 units beyond the drawn head.

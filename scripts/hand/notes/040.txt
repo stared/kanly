@@ -1,0 +1,7 @@
+台 ㇜: Klee One starts the rising part with a head that reaches left to x 13, past where the diagonal comes down (x 27); corner put at 23,52 as a compromise, so the last bit of the diagonal runs up to 1.9 left of the ink's middle and the head's left tip is not covered.
+台 ㇜: marked | because its right end runs into the dot ㇔; the end is put on the dot's middle line.
+右 ㇑ (left side of 口): its head lies under the sweep ㇒; kept h (the ㇕ starts on it), start at y 61 read from the ruler where the two inks merge, so its height is uncertain by about 1.
+名 ㇑ (left side of 口): its head touches the end of the sweep ㇇ in the same way; kept h, start at y 67.5 uncertain by about 1.
+史 ㇏: written as a short flat start (L) and one arc, as the machine line has it; Klee One shows a flat head 14 long before the sweep.
+号 ㇉: the lower right corner of the hook is thicker in Klee One than the brush draws; corner at 66.8,102.2 leaves a sliver inside the bend.
+各 名 ㇇ and 各 合 ㇏: marked ^ (they set off from inside the ㇒); the start point is where the two middle lines meet, read by eye.

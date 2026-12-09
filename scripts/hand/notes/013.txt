@@ -1,0 +1,9 @@
+all dots ㇔: started at the edge of the ink (as the examples 道 予 do, tools2 "ink ahead of start" 0 to 1), not half a width in as the brief's text says
+伝 ㇜: Klee's corner has a point to the left (to x 37.5 at y 94) that the two middle lines do not reach; the down part is one gentle C because the ink bends left over its last 7 units; corner put at 45,94.9
+低 ㇙: Klee's rising part sets off 13 units left of the upright (x 33 to 46, y 82 to 88); written as two movements (down, up-right) with the corner on the upright, so that head is only partly covered by the brush
+低 ㇂: bottom corner put at 94.5,103.4 by eye from the picture; the hook's width differs from Klee's a little
+似 ㇀: start set 2.4 inside the ink's left edge (36.2, ink from 33.8) because the brush's round start poked out; the ㇑ before it is marked | as ending on it
+似 last ㇔: its head touches the right edge of the long ㇒ (tools2 shows 5.5 ink ahead of start); left unmarked (free), could be v; written as a Q because it bulges by more than 1
+位 ㇔ and 住 ㇔, 伯 ㇔: written as Q (one arc) since the ink is bowed by about 1 unit; 伯 ㇔ runs down-left like a ㇒ and ends on the box's top stroke (|)
+伴 right ㇒ of the two top ticks: taken as a free end just above the first ㇐ (tip at 74.6,44; bar's top edge at 47), not marked |
+all 亻: the ㇒ shows -1.0 to -1.2 at mid-length in tools2 where the upright joins it and the ink is wider; left as is

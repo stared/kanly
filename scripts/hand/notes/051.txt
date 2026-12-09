@@ -1,0 +1,10 @@
+堇: Klee One has no glyph for it (ruler.py fails, the picture shows placeholder boxes of another font, centred in the box), so no ink was read; the lines are the info.mjs layout (set to the right, as a component) tidied by hand, marks assumed (two ㇑ end on the short ㇐, box h/+/^, middle ㇑ +), unchecked.
+基埼堀堆堤堪 (and 土 at the left of 埼堀堆堤堪): the ㇀ starts at the edge of the ink as the brief says, but the brush's round start then shows about 2 units outside Klee One's slanted head at the lower left; starting 2 further in would cover it.
+埼: ㇔ of 大 is marked ^ and starts on the middle line of the ㇒ (it touches the ㇒ in Klee One); written as one Q since the ink bows slightly.
+堀: ㇒ of 尸 is marked h (the ㇕ and the lower ㇐ set off from it); the two ㄴ strokes (㇄) end on the right-hand ㇑ strokes (|), which stick out below them.
+堂: ㇖ marked ^ (its start lies inside the left ㇔); the ㇑ of 土 starts just under 口, about 1 unit clear, left free.
+堅: stroke 3 (㇑ inside 臣) is written as a plain upright ending on the ㇕ (+); the info line's extra turn to the right was not followed. Stroke 6 likewise +.
+堆: the long ㇑ of 隹 is ^ and starts on the middle line of the ㇒ at y 36.5; the short ㇒ is | ending where the top ㇐ and the inner ㇑ meet.
+堕: ㇇ of 阝 is marked + (starts in the head of the ㇑, ends where ㇁ sets off, so it does not thin there) and ㇁ is ^; unsure whether the fitter expects this pair of marks. The ㇑ of 月 is ^ starting on the ㇒.
+堤: strokes 2 and 9 are plain uprights (the info lines' hooks were not followed); stroke 9 ends on the ㇏ (+).
+堪: stroke 11 has kind ㇟ but in Klee One it is ㄴ with a rounded bend and no hook up at the end; written with a small arc at the bend. ㇗ likewise has a rounded corner, written as upright then one C for corner and bottom.

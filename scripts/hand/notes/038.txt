@@ -1,0 +1,9 @@
+厷: Klee One has no glyph for it (ruler.py and tools2.py fail on it); info.mjs's line is squeezed into the left half. Written over the plain outline the picture tool shows for it (full box), read off the picture by eye, accuracy about 1-2 units; not checked by tools2.
+去 ㇜: Klee One's corner has a spur to the left (ink to x=17 at y=97, the slanted line's middle ends near x=28); the corner is put where the two middle lines meet, so the spur is not covered.
+参 ㇜: same spur at the corner (ink to x=26.8, corner written at 35.3,32.8).
+参 ㇒ (4th stroke): its head touches the underside of the ㇜'s level part; written as a free start at 54.3,33.2, could be v.
+収 ㇙: Klee One's rising part starts far left of the upright (ink from x=4.5 at y=79) and crosses its foot, like a separate ㇀; kept as ㇙ with the corner at 18.6,76, so about 14 units of ink to the left are not covered.
+収 ㇇: its tip (43.2,98.8) comes close to the ㇑ (right edge about 40.8) but does not seem to lie in it; left as a free end.
+反 ㇐/㇒: the ㇒'s head shows above the ㇐, so the ㇐ is ^ (sets off from inside the ㇒) and the ㇒ is h; the ㇒ is one arc, not upright-then-sweep.
+去 ㇔, 参 ㇔, 双 ㇔, 叔 ㇔: starts are about 1.3 from the ink's edge (less than half the width), because half the width in left the head of Klee One's outline uncovered in the picture.
+去 ㇜ and 参 ㇜: the level part is marked as ending on the ㇔ (| / +); in Klee One it just reaches the dot's middle.

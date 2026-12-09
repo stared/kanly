@@ -1,0 +1,7 @@
+崔 stroke 3 (㇚): Klee One shows a plain upright stroke with no hook; kind kept, written as one straight segment.
+崖 strokes 4-5 (㇐, ㇒): the ㇒ sets off at the left head of the ㇐ with its head showing above it; marked ㇒ `v` and ㇐ unmarked, could be ㇐ `h` + ㇒ `^`.
+崎 stroke 6 (㇔): the long dot touches the ㇒ at its start; marked `^` with the start on the ㇒'s middle line, could be a free start.
+嵐 stroke 11 (㇀): its tip runs into the last dot; marked `|` ending on the dot's middle line, could be a free thinning end; its round start pokes slightly out at the lower left.
+嵐 stroke 5 (㇈): lower right corner placed at 102.5,101.8 in a thick blob of ink; the corner position is a judgement.
+崇 崎 崩 島 hooks (㇚ ㇆): the corner before the hook is set about 2 units above the ink's bottom; tools2 shows 1-1.5 side offset there.
+巛: each leg written as one Q arc (legs are slightly bowed); heads lean right of the red at the top.

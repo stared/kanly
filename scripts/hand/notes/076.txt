@@ -1,0 +1,7 @@
+帳 ㇙: in Klee One the rising part starts left of the upright (ink from x 45.5 at y 97-100) and crosses it; my corner is at the upright (57.9,97.0), so that left foot is not covered.
+席 ㇒: marked ^ (sets off from the left end of ㇐), but its head shows about 2 units above the ㇐; could be v.
+帰 ヨ: the bottom ㇐ sticks out only 1.8 past the right side; I gave it the free end and ended ㇕ on it (㇕|), middle ㇐ ends on the right side (㇐|).
+帽 目 bottom ㇐: sticks out only about 1.4 past the right side; treated as ^ with free end, ㇕+ ends on it.
+帝 常 ㇒ under the top: end put on the middle of the ㇖ horizontal (|); tools2 shows -3.8/-4.0 to the side near the end where the two inks merge.
+帝 帯 席 帰 常 centre ㇑ of 巾: starts free just below the stroke above (gap under 1 unit), no ^ mark.
+帳 first ㇑ of 長: marked H (top ㇐ sets off from its head, ends on the long ㇐).

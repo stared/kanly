@@ -1,0 +1,8 @@
+⻏ ㇑/㇇: the upright's head shows above the top stroke, whose left end is hidden in it; written as ㇑h (free start at the ink's top) and ㇇^ starting on the upright's middle line, although ㇇ is drawn first.
+⻏ ㇁: marked ^, its start hidden in the thin end of ㇇ (sharp V there in Klee One); start put 2 units inside so the round head does not poke out on the left; the lower right turn into the hook is rounded in Klee One, the corner point is a guess within about 1 unit.
+⺷ ㇑: in Klee One it runs only from the first level stroke to the third (no part above or below), so marked +; ㇒ ends on the first level stroke right where ㇑ starts, marked |.
+⺷: the rough lines from info.mjs sit about 13 units higher than Klee One's ink; the strokes follow the ink.
+⺕ ㇕: no left side here, so its start is free and it ends on the bottom stroke (|); the bottom stroke sticks out past it at the right and has no mark.
+⺦ ㇀: its head in Klee One is a slanted cut reaching down to y 77; a rising stroke gets a round start, which sits a little outside the ink at the lower left.
+⺨ ㇁: one arc for the whole body leaves up to 0.8 to the side in the middle; the hook is drawn as an arc, its inner corner is sharper in Klee One.
+⺗ ㇔ (first and second): the dots are slightly bent in Klee One, written as one Q each instead of a straight line.

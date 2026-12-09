@@ -1,0 +1,11 @@
+all ten, crown dot ㇔ (stroke 2) and other dots: started half a width inside the ink as the brief says; in the picture the brush leaves the top ~2 units of the dot's head uncovered
+all ten, crown ㇖ (stroke 3): marked ^ because it sets off from inside the left dot's body (not its head); the dot itself left unmarked
+宛 ㇆ (stroke 7): the down side bends left at its foot and the hook is thicker than the body near the corner; corner point at the foot is a compromise (tools2 shows +1.5 there)
+宛 ㇟ (stroke 8) and ㇆: ㇆ marked ^ as starting inside the head of ㇟; ㇟ left unmarked (could be h)
+実 ㇒ (stroke 7): written as a straight segment then one C (two segments for one movement) because the long upright part does not fit a single arc; its head is free just under the crown line
+客 ㇇ (stroke 5): start put on the ㇒ (mark ^), the machine line starts further right; tools2 shows +4.0 near the rounded corner where the ink merges
+客 ㇏ (stroke 6): marked ^, start placed where its line meets the middle of the ㇒; the start is hidden in the join of ㇒ and ㇇ so the exact point is a guess
+室 ㇜ (stroke 5): Klee's corner has a pointed tail to the left (ink to x=24) that a middle line cannot give; corner at 31,61.7 is a compromise, diagonal written as Q since it is not straight; marked + (starts in the ㇐ above, ends on the dot)
+宮 ㇒ (stroke 7): marked + (from the bottom of the upper box to the top of the lower one); mostly hidden in the two strokes, the visible part is about 12 units
+宰 ㇔ (stroke 6): its head touches the underside of the ㇐ above; left unmarked (could be v)
+宰 ㇒ (stroke 7): ends on the long ㇐ (mark |); tools2 shows -3.5 near the end where the two inks merge

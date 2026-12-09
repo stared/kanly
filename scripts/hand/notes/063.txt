@@ -1,0 +1,8 @@
+宁: Klee One has no glyph (ruler and tools2 fail; the blue outline in b.png is another font's); lines are the info layout tidied by hand (㇑| onto the ㇖, ㇔h/㇖^ assumed as in 宀, ㇚^ from the ㇐ with a curved hook), unchecked against ink; the layout sits right of centre as in the info.
+孫 ㇜ (5th stroke): the second leg in Klee One is a dot whose head sticks out ~6 units left of where the first leg meets it (to x 49.5, y 37.5); the corner is put where the middle lines meet (57.2,41), so that head is not drawn; its end touches the next ㇜ only at the edge and is left free (no |).
+孫 ㇜ (6th stroke): the level leg's head also sticks out left of the corner (ink to x 43, corner at 51.8); its right end is put on the ㇔ (|) which it touches at x 91-93.
+孝 ㇖: its start touches the lower edge of the long ㇒ without lying inside it; written as a free start at x 41.6 (mark | only).
+孤 孫 孰 ㇀ (the rising stroke of 子): starts moved 1.5-2.5 units inside the ink's edge, as the brush's round start otherwise shows outside the outline.
+孤 ㇒| (top of 瓜): taken to end on the head of the next ㇒, which is left without a mark (its start is free at the top).
+孰 口: the left side sticks out below the bottom stroke (free end at y 53) and the bottom stroke past the right side; marks h, +, ^.
+它 ㇑: the info line has a stray second segment; written as a plain upright ending on the ㇖ (|).

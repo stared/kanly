@@ -1,0 +1,9 @@
+亚: Klee One has no glyph for it (ruler.py and tools2.py crash on it; the picture shows placeholder boxes), so nothing could be read off the ink: all six strokes are laid by eye on the layout info.mjs gives, unchecked.
+亚: the given strokes (㇐ ㇑ ㇑ ㇔ ㇒ ㇐) fill only the upper half of the box, the bottom line at y 54 — the stroke data itself looks like a part of another kanji, not a whole 亚.
+亠: the first stroke is given as ㇑; in Klee One it is a short upright with a slanted head that ends on the horizontal — written as ㇑| from the head's top to the horizontal's middle.
+亟 ㇉: the last segment (hook to the upper left) is a straight line; in Klee One it sags slightly (about 0.8 lower in the middle), and the corner at the bottom of the upright is rounded.
+亟 ㇏: the end is blunt in Klee One and the brush pokes slightly above it; the line itself is within 0.6 of the middle of the ink.
+亢 ㇒: marked h because ㇈ sets off from its head; the head in Klee One has a small leftward cut (ink starts at x 34) that the single arc does not follow.
+亢 ㇈ and 亡 ㇄: the rounded corners are written as short arcs between straight parts, after 化 ㇟ in the examples; the outer edge of the lower left corner in Klee One is a little rounder than the drawing.
+交 ㇒ (third stroke) and ㇔: both heads are fatter in Klee One than the brush draws them; the middle lines are on the ink, the outline differs at the starts.
+交 ㇏: Klee One ends it with a blunt slanted cut; the end is put at the cut's middle (103.8,102.5), the brush leaves the lower corner of the cut a little unfilled.

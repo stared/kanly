@@ -1,0 +1,12 @@
+奚 stroke 5 (㇜): in Klee One the second leg has a head that sticks out about 9 units left of where the first leg lands (ink from x30, the leg lands at x38-39); the corner is put where the two middle lines meet (38,46.6), so the head is only partly covered.
+奚 stroke 6 (㇜): the same, larger: the level leg starts at x21 and the slanted leg lands at x38-40; the first leg is one arc bent flat to a corner at (29,63), a compromise between the meeting point and the tip; a corner at the tip (21.5,63.2) made the brush poke out left.
+奚 stroke 5 and 6 ends (|): taken as ending on stroke 6's first leg and on the dot (stroke 7); the ink is merged there, read from the ruler only.
+奐 stroke 6 (㇟): the hook at the end is tiny (ink up to about y54 at x74); written as a short last segment, tools2 shows -2.5 at the last place.
+奐 stroke 2 (㇇): its sweep is written straight (L) and marked + (starts in ㇒, ends on the top of the box).
+奨 stroke 7 (㇒) is marked | as ending on the head of ㇚ (stroke 9), and ㇚ is left with a free start; it could as well be ㇚ ^.
+奨 strokes 5 and 6 (㇔): their heads touch the underside of stroke 4; left unmarked (free).
+奪 stroke 13 (㇚): starts just under stroke 11 (gap under 1 unit); left as a free start.
+奪 and 奮 strokes 7, 9, 10, 11 (㇐): marked ^ with free right ends, no right side exists; stroke 7 starts in ㇒ (stroke 4), the others in ㇑ (stroke 5).
+奴 stroke 5 (㇏): starts free at y38, not touching stroke 4 (gap about 3.5 units); its end flattens strongly (second bend point 94,99).
+契 stroke 4 and 奨 stroke 3 (㇀): the brush's round start pokes a little out of Klee's head at the lower left.
+奥 stroke 3 is kind ㇆ but Klee One shows no hook at its foot; written as two straight segments.

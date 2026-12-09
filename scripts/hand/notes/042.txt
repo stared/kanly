@@ -1,0 +1,6 @@
+呉 ㇞ (stroke 4): the brush draws this kind badly (blobs at both corners, right leg thin) though the line is on the ink; kind kept as given
+呉 ㇒ (stroke 6): Klee's head is wider to the right than the brush makes it; line goes down first, then sweeps
+呼 ㇁ and 周 ㇆: hook written as one curve (as in the 予 example) because Klee's hook is fat at the corner; a straight hook sat 0.7-1 above the ink
+呆 ㇏ and 味 ㇏: tip placed 0.5-1 short of the ink's tip because the brush overshot it in the picture
+告 ㇐ (stroke 2): marked ^ as it sets off from inside the ㇒; info gave ㇑ of 告 a stray tail, written as a plain ㇑| ending on the long ㇐
+吾 ㇑ (stroke 2): kind ㇑ kept though it slants (52.8 to 40.5 in x); marked + (starts in the top ㇐, ends on the long ㇐)

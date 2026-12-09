@@ -1,0 +1,10 @@
+停 stroke 2: kind given as ㇚ but Klee One shows a plain upright (no hook); kept the kind, written as one straight segment, and the brush thins its lower end as if it were a hook.
+健 stroke 11 (㇏ of 廴): written as two segments, a short level head then one C, because the ink is level from x 27 to 38 and then bends down; one C was 1 to 2.5 off.
+健 strokes 9 and 10 (㇇ ㇇): the first is marked | as ending on the head of the second; the junction at about (34,56) leaves a small unfilled corner of the second stroke's head.
+偶 stroke 10 (㇀): its tip runs into the dot (stroke 11), left as a free end at 79,80.1 inside the dot; start set 2 units inside the ink edge because the round start of the brush poked out left.
+偏 strokes 4 and 6 (㇕ and ㇒ of 戸): the ㇒ head shows above the ㇕ start at the upper left; ㇕ marked | (free start), ㇒ unmarked, not sure which mark fits.
+偽 stroke 7 (㇆): starts inside the long ㇒ (marked ^), its right side written as one C since it leans more toward the bottom; hook is a straight segment though the ink bellies down about 1 unit.
+偽 stroke 6 (㇕): marked + as starting inside the long ㇒ and ending on stroke 7; stroke 5 marked | with a free start left of the ㇒.
+傍 stroke 6 (㇒ under 亠): start is free but nearly touches the ㇐ above (gap under 1 unit); marked | only.
+傍 stroke 11 (㇆ of 方): marked ^ as starting inside the last ㇒, which is written after it.
+側 stroke 8 and 偵 stroke 10 (short ㇒): Klee One's head is fatter on the right than the brush draws; the line is in the middle of the ink.

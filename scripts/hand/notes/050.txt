@@ -1,0 +1,9 @@
+垔: Klee One has no glyph for it (ruler.py and tools2.py fail on it, the picture shows empty boxes); its lines were measured by hand on the right part of 煙 in Klee One, which is where the machine-laid line also comes from, so it sits in the right two thirds of the box and was not checked by tools2 or a picture.
+垔 stroke 5 (㇑): the machine-laid line has a turn to the right at its foot, but in the ink of 煙 it is a plain upright ending on the box's bottom stroke; written straight, kind kept.
+埶 stroke 5 (㇟): in Klee One it goes down and turns right, ending at x 57 where the dot (stroke 11) sets off, with no visible upward hook; written without a hook segment, kind kept.
+城 strokes 4 and 5: ㇒ and ㇐ share the upper left corner; written as ㇒ h and ㇐ ^ (the bar sets off from the sweep's head), not sure this is the mark wanted there.
+城 stroke 6 (㇆) and 型 stroke 6 (㇚): tools2 shows +2.5/+3.0 at the hook's corner only (the corner of the two middle lines), the rest is on the ink.
+執 stroke 4 (㇔): its head touches the underside of stroke 3; written with a free start (no v mark).
+域 stroke 8 (㇀): its tip touches the left edge of ㇂; written with a free end at the tip of the ink.
+All ㇀ of 土 on the left (垣埋城域培, and 埶 stroke 8): Klee One's head is a slanted blob; the start is put between the ink's middle at the edge and the line of the stroke, tools2 shows up to 1.0 to the side at the first or second place.
+All ㇔: started about 1.5-2 inside the ink (roughly half the width in, as the brief says), so Klee One's outline shows a little beyond the red at the head.

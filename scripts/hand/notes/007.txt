@@ -1,0 +1,7 @@
+习: Klee One has no glyph for it (ruler.py and tools2.py fail on it), so nothing could be measured; the lines are the machine-laid ones from info.mjs tidied (hook of ㇆ as one arc), small and in the left half of the box as KanjiVG has it; the blue outline in d.png is some other font, not Klee One.
+乡: Klee One has no glyph for it either; the three strokes are the machine-laid lines from info.mjs unchanged, not checked against any ink.
+乏 ㇑: marked | (free start): its head shows 0.5 below the first ㇒ with a hair of white between; ㇏ is off by about 1 at its end knob.
+乗 strokes 4 and 5 (the two short ㇑): both ends free, they cross the third ㇐ and stop short of the second and the sixth; stroke 5 leans and thins like a ㇒, written as one arc.
+乎 ㇚: the upright is bent (x 51 at the top, 57 in the middle, 55 at the bottom), written as one arc; tools2 shows +2.2 at the hook's corner.
+乱 box: the bottom ㇐ sticks out past the right side by about 1.5 only (㇕ +, ㇐ ^); the third stroke ㇑ is + (head inside the ㇒, foot on the box's top).
+也 ㇑: its head leans left at the very top (y 10 middle 52.6, then 54.5), written straight.

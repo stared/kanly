@@ -1,0 +1,10 @@
+尗: Klee One has no glyph (ruler and tools2 fail; the blue outline in the picture is another font), so no ink was read; lines are the info layout tidied by hand, unchecked.
+尗 stroke 1: kind ㇚ kept, but written as a plain upright ending on the long ㇐ (|), without the stub the info line had at its foot; it looks like ㇑ (the upright of 上).
+尊 ㇚: marked v (head touches the underside of the box's bottom stroke and shows slightly to the left); could be ^.
+導 ㇚: written free, starting at y 69.6: the ruler shows a thin gap (69.0-69.8 at x 68) between ㇏ and its head; could be v.
+尞 ㇔ (stroke 4) and ㇒ (stroke 5): in Klee One they are large and far apart (at x 20-33 and x 77-88), run into the ㇒ and the ㇏ of 大, unlike the info layout; both marked | with ends on those strokes' middle lines.
+尞 ㇑ (left side of 日): its head is hidden in the ㇒ of 大, so marked ^ instead of h; the ㇕ still starts on it.
+尞 lower ㇒ (stroke 11): its head starts right under the foot of the left side of 日 (gap of about 1.4), start put at 38.8,79.6 in the slanted head.
+尋 ㇕ (stroke 1): there is no left side (ヨ), so its start is free and it is marked | only; bottom ㇐ of ヨ sticks out past it, free both ends.
+尊 ㇟: marked + (sets off from the top ㇐, ends on the right side of the box); its corner written as a small round arc as in 化.
+尓 ㇐: marked ^, its head lies in the first ㇒ (no ink left of the sweep).

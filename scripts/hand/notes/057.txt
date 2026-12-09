@@ -1,0 +1,9 @@
+夭 央 失 夹 夾: the long middle ㇒ is written as a straight L (the upright part) followed by one C (the sweep), two segments, because one C could not hold the long upright part within 1 unit; the join is smooth, not a corner.
+夭 ㇒ (3rd stroke): marked ^, its head lies inside the first ㇒ at the top; info.mjs shows it starting there too.
+央 ㇑ (left side of the box): marked H, it ends on the long ㇐ which runs through; the right side of ㇕ also ends on that ㇐ (+).
+奇 ㇔: marked ^ and written as one Q, the ink runs out of the ㇒ without a gap and is slightly bowed; its start inside the ㇒ is a guess (50,30.7).
+奄 奇: left side of the box sticks out below the bottom stroke (free end, h); the bottom ㇐ sticks out a little past the right side (^, free end), by about 2 units only in 奄.
+夸 ㇉: the corner before the hook (68,102) and the hook's curvature are read by eye, the tool shows +1.5 at one place near the second corner.
+夾 two short ㇏ (3rd and 5th strokes): marked ^, each sets off from inside the ㇒ beside it; start points on the ㇒ are estimated.
+奉 ㇏: marked ^, sets off from the second ㇐ (ink is joined there), not from the third.
+夹 ㇔ and 奈 ㇔: free starts set about 2.2-2.8 in from the ink's edge; the picture still shows a little white at the head.
