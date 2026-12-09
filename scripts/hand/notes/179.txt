@@ -1,0 +1,6 @@
+翼 1 ㇆: FIX on the hook corner left as is: the ink below the corner runs on into the top bar of 田 (gap under 0.3), so the checker counts 6.2 beyond it; the heel itself ends at 41.0 and the corner is set 2.1 above it.
+翟 1, 4 ㇆: Klee One has no hook on these (the down leg ends plainly at y 48 and 47); written level and down only, M L L.
+翟 2, 3, 5, 6 ㇒: info.mjs's short tick and longer sweep do not match the ink; Klee One has two sweeps of like length in each half, the upper from the level (^), the lower from the down leg (^); written as the ink shows.
+考 6 ㇉: no rule for ㇉; written M L L C L (down-left, level, bowed down, hook). Its head shows above the big ㇒, so the start is free at the head's tip, not ^.
+習 7 ㇔|: the dot of 白 is curved (upright at the top, slanting at the end); as one L it is up to 1.2 left of the ink's middle at y 58.
+羽 翁 翌 習 翻 ㇀: Klee One starts a rising stroke with a pointed head to the lower left; the brush's round start pokes out below it (brush, not line).

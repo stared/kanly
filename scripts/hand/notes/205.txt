@@ -1,0 +1,2 @@
+謄 9 ㇒: its tip touches the right side of 月 (ink gap under 0.5 at x37-40, y64-66); the checker follows that ink on 7.8 into 月; the end is left at the sweep's own tip (38.2,65.2).
+諮 9 ㇀: the start is at the ink's edge as the checker wants, but the brush's round start pokes out below Klee One's outline at the lower left; brush, not line.

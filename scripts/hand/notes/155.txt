@@ -1,0 +1,2 @@
+皮 3: info.mjs gives ㇑ with a leg to the right at its foot; the ink is a plain upright ending in the bar of ㇇, written as M L with mark |.
+盆 3: the hook of ㇆ is concave in Klee One; a straight last leg cannot satisfy both the corner check and the middle of the hook, so the hook end sits 0.6 low of the tip to keep the line in the ink.

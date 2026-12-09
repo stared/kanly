@@ -1,0 +1,4 @@
+胥 1 ㇖: checker sees 7.5 of ink ahead of the hook's tip, but that is the ㇐ (stroke 3) below it across a 0.5 gap (ruler x76: 26.0(3.0) then 30.8(5.5)); the hook ends in white at its tip, kept there.
+胥 6 ㇚: the ink has no hook, only a straight upright to y104.5 (rule 10); written as one straight leg.
+脅 2 ㇒: checker sees 8.0 of ink ahead of the tip, but that is the top of ㇒ (stroke 4) across a 0.8 gap (ruler y34: 31.9(4.2) then 36.8(4.0)); the sweep ends in white at its tip, kept there.
+胸 10 ㇚: the ink has no hook; the upright runs down into the bottom of ㇄ (stroke 9) and stops there (rule 10); written as one straight leg ending on ㇄'s middle line.

@@ -1,0 +1,7 @@
+針 2 ㇔v: the dot's head lies against the right edge of the ㇒ and stays visible there (v); the checker reads the ㇒'s ink as part of the dot and asks to move the start back 7.8 into the ㇒: FIX left.
+釣 2 ㇔v: as 針 2, the dot's head beside the ㇒, still visible; checker FIX (move back 7.5) left.
+鈍 2 ㇔v: as 針 2, the dot's head beside the ㇒, still visible; checker FIX (move back 7.8) left.
+野 7 ㇀: Klee One's rising stroke bends up at its head and is slightly curved; written as one L on the body's middle, so the brush's start pokes out below-left of Klee's head.
+針 8 ㇀: as 野 7, the ink is curved (a C in the font) but ㇀ is M L; the start pokes out below-left of the head.
+釣 8 ㇀: as 野 7, start pokes out below-left of Klee's head.
+鈍 8 ㇀: as 野 7, start pokes out below-left of Klee's head.

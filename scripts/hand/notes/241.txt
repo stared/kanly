@@ -1,0 +1,3 @@
+魅 14 ㇒: its tip touches the left dot-stroke of ム (no white between them at y79), so the checker reads the dot's ink as ink ahead; the end is left at the sweep's own tip, free
+鬱 16 ㇆: the ink of 冖 has a level and one straight leg down to the left, with no separate down leg and no hook; written as M L L (level, that leg), kind kept
+鬱 23 ㇄: the corner FIX (12 of ink beyond) reads the ㇟ of 匕, which starts 0.6 below the corner of 凵 at the same x; the corner is kept where 凵's own ink has 2.0 beyond it

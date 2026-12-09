@@ -1,0 +1,3 @@
+穂 11: info.mjs gives the ㇑ a second leg to the right at its foot (71.6,65.2 -> 91.2,62); the ink has none: written as one upright that ends on the bottom bar's middle line (|).
+稚 4, 程 4: the ㇒ of 禾 starts inside the upright; the brush's head at that start shows a small lump right of Klee One's outline just under the bar (brush, not line).
+穀 14: the ㇏ of 又 starts in white just under the ㇇'s level (ruler shows a white gap at y 62.5), so it has no ^ mark, unlike info.mjs's join.

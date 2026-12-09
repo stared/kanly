@@ -1,0 +1,6 @@
+窓 5: ㇟ has no hook in Klee One (down, round corner, level, free end); written M L C L, without the last L.
+窮 15: ㇉ is not in rule 1; written M L L C L (down, level, down bowed, hook), the start h because the ㇐ (14) starts on its head.
+窮 11: ㇀ end marked | as it stops inside the ㇒ (12) where both overlap near x 49-52; the ruler cannot separate the two there.
+端 10: ㇒ marked + (head hidden under the bar ㇐ 9, end on the ㇆ level); the brush shows a small lump of its head above the bar.
+章 11: ㇑^ starts on the middle of the bottom bar of 日; its round head shows a small lump above that bar in the picture (brush).
+端 5: ㇀ in Klee One dips at its head and is concave; one straight L leaves the start a little low of the outline.

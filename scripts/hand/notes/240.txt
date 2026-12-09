@@ -1,0 +1,3 @@
+駆 14 ㇗: in Klee One the upright of 区 runs on 11 below the bottom stroke (to y 103.5), the bottom stroke starting from it; a ㇗ (M L L) cannot have that, so the corner is at the bottom stroke's middle and the corner FIX (11.2 of ink beyond) is left; the upright's foot below is not drawn
+驚 3 ㇑: Klee One's stroke tapers to a point at its foot (ink 2.0 wide at y 25); the end is at the ink's tip as rule 3 says, but the brush's round full-width end pokes about 1 out to the left there (brush, not line)
+験 12, 騰 10, 驚 12, 駅 14 ㇏: with the end 0.5 short of the tip as the checker wants, the brush's end still runs about 1 past Klee One's tip in the picture (brush, not line)

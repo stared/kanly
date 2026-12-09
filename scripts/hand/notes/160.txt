@@ -1,0 +1,6 @@
+硫 硬 碑 確 磁 礁 礎 stroke 3 (and 碁 11, 磨 14): the box's left side is marked ^, not h as rule 8 says: in Klee One its head is hidden in the ㇒ above, the ink runs on unbroken into it.
+磨 stroke 2: the top bar is marked h: the ㇒ of 广 starts at its head and covers it.
+碑 stroke 8: info.mjs gives the ㇕ a tail curling left; the ink has none: the bottom bar runs 4 past the right side, so the ㇕ is written + ending on the bottom bar's middle.
+礎 stroke 15: info.mjs gives the ㇑ an extra leg to the left; the ink is a plain upright from the ㇖ down into the ㇏, written as one L marked +.
+硬 stroke 11: with the bend points where rule 2a allows, the lower third of the sweep runs about 1 above/left of the ink's middle (checker passes); the outline sits slightly inside Klee One's curve there.
+礁 strokes 14-17, 磁 strokes 11 and 14: the dots bow in Klee One; as ㇔ they are one straight L, so the outline is straighter than the font's.

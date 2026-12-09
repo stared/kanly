@@ -1,0 +1,4 @@
+挟挨挫振挿捉捕捗捜捨 3 ㇀: the line runs through the ink's middle, but the brush's round start pokes out below Klee One's lower-left start of the rising stroke; brush, not line
+挨 9 ㇒^: its head touches the bottom of bar 7 (矢's first bar) with no white between; marked as starting inside that bar
+振 4,5: 厂's corner written as ㇐h with the ㇒ starting on the bar's middle (^); Klee One's head at that corner pokes up-left beyond both
+捜 10 ㇏: info.mjs starts it at the ㇇'s bar, but the ink starts in white just under the bar (gap at x55 and x58), so it has a free start and no mark

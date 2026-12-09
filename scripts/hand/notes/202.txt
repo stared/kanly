@@ -1,0 +1,5 @@
+詠 12 ㇏: sprawdz.py passed a line 3 units right of the ink's middle (where ㇒ and ㇏ overlap the wide ink hides it); rewritten from ruler middles, now within 0.3.
+詣 9 ㇟: the hook bows to the right, and an L cannot follow it; its middle is up to 0.8 off at y 34.
+試 12 ㇂: the hook bows and is written as one L; up to about 0.8 off at y 85-91, and the corner was set where the checker accepts it.
+該 13 ㇔^: the dot's head merges into the second ㇒ with no head of its own, so it starts on that ㇒'s middle line.
+試 10, 詩 9, 話 10 ㇑: info.mjs gives these an extra leg that the ink does not have; each is written as one L.

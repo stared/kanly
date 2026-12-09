@@ -1,0 +1,2 @@
+莧 all strokes: Klee One has no glyph for 莧 (sprawdz.py crashes on it); KanjiVG's 莧 is 寛 strokes 4-13 at the same coordinates, so the lines were read from 寛's ink and checked as 寛 (t_寛.txt: 0 to fix). Unchecked under its own name.
+菐 all strokes: Klee One has no glyph for 菐; KanjiVG's 菐 is 僕 strokes 3-14 at the same coordinates, so the lines were read from 僕's ink and checked as 僕 (t_僕.txt: 0 to fix). Unchecked under its own name.

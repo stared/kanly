@@ -1,0 +1,1 @@
+蒦: Klee One has no glyph for it (ruler.py fails: no outline), so there is no ink to read; not written, absent from p.txt and p.json

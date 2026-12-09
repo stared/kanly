@@ -1,0 +1,1 @@
+枠 6 ㇈: the round lower-left corner of 九 is wider in Klee One (6.5) than the brush; the drawn corner sits about 1 inside the outline's outer curve and the hook heel shows slightly at the lower right, though the line passes the checker

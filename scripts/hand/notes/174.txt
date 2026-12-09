@@ -1,0 +1,2 @@
+継 13 ㇗: Klee One's upright runs on 8 below the bottom bar (to y 104.8, bar at 96.3); the corner is left where the two middle lines meet, so the corner FIX (move on 5.3) stays, and the brush does not draw the part of the upright below the bar
+網 14 ㇄: Klee One's lower left corner is round and its bottom bows down a little; the corner is set where the checker's 0.55 rule wants it, and the square corner of the brush pokes out under the round one

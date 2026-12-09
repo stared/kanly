@@ -1,0 +1,2 @@
+肙, all 7 strokes: Klee One has no glyph for 肙 (ruler.py and sprawdz.py fail on it), so its lines are not read from ink: its 月 is taken from 肖 as written here (scaled to x 24-86, y 45-103) and its 口 placed above by eye; unchecked by sprawdz.py.
+肌, stroke 6 (㇈): the long upright and the tight round at its foot are one C as the brief asks; the C leaves the ink by up to about 1 at the start of the round (seen in the picture, red right of blue around y 70-95); it cannot hold both.

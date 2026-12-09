@@ -1,0 +1,6 @@
+毀 9: info gives ㇐, but the ink is curved (head dips at x 8-14, then rises at slope -0.3 to the tip); written as one C, not an L.
+毀 1: Klee One starts this ㇒ with a thin pointed tip; the brush's slanted start cut sticks out about 2 to the left of it (brush, not the line).
+毋 4: info gives ㇒, but the ink is a straight level bar (bows under 0.5); written as M L.
+毎 2: the bar's left end stops at the left edge of the ㇒ it crosses; marked ^ with the start on the ㇒'s middle line, not a free start at x 30.5.
+殻 5: the ㇖'s level leg runs to the left edge of the dot (stroke 4); marked ^ with the start on the dot's middle line.
+毒: one checker run during work wrote its JSON to /tmp/x.json by mistake (outside the output directory); nothing else was written outside.

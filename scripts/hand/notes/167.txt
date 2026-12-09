@@ -1,0 +1,5 @@
+筑 9 ㇀: the ink sags about 1.2 below the straight line in its middle (x 22-25); rule 1 gives ㇀ one L, so the FIX at 44% is left.
+筑 11 ㇈: one C for the bend down and round (rule 1) cannot follow Klee One's tight lower-left corner; the outline is rounder there and a little low on the bottom leg.
+競 10 ㇟: the ink is down, then a sharp turn up to the right with a pointed foot sticking out left behind the corner (x 27-34, y 97-99), as a ㇙; no ㇟ level or hook. Written as down, a short C at the corner, then L up-right; the foot is not drawn, since a second M is allowed only for ㇜ ㇙.
+笛 6, 筆 6, 等 6: info.mjs gives ㇒ (in 等 at 68,17 to 65,23, in 筆 bending back to 79,38) where the ink is a dot ㇔ from the ㇐ down to the right; kind letter kept, the ink's line written.
+第 9 ㇉: kind not in rule 1; written M L L L L (down-left, level, down, hook) with sharp corners as the ink shows.

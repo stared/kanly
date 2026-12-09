@@ -1,0 +1,4 @@
+斑 8 ㇏: in Klee One this short right sweep ends round, like a dot; written as ㇏ 0.5 short of the tip, the brush's slanted end pokes past the blue outline (brush, not line).
+斑 7 ㇀: the brush's round start pokes below Klee One's thin slanted head at the lower left; the line starts at the ink's edge.
+敷 7 ㇔: the top-right dot does not touch the bar under it in Klee One (gap about 1.5), so it is free, not | as info.mjs's line suggests.
+整 13, 15 ㇑: both end on the bottom bar's middle line; the round end pokes slightly below that bar's lower edge in the picture (brush).

@@ -1,0 +1,4 @@
+爽 8: the ㇒ of the lower right X ends free at its ink's tip (62.8,74.4); the checker reads 5.0 of ink ahead because the ㇏ (stroke 11) lies 0.25 beyond that tip, with white between (ruler step 0.5)
+爵 2: the dot bends (its head steeper than its tail); a straight M L cannot keep within 0.6 at both 12% and 76%: the checker flags one end or the other, left at 12% (1.0)
+熱 5: kind ㇟ but Klee One's ink has no hook: it goes down, turns round and ends level at x 60.3; written as M L C L without the hook leg
+爆 19: kind ㇔ but the ink is a long curved stroke (slope 0.83 at its head, 0.3 at its tip, 3 off a straight line in its middle); written as one Q from the trunk ㇚ to its tip, not M L

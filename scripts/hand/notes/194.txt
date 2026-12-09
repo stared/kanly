@@ -1,0 +1,5 @@
+虐 9 ㇗: FIX left. Klee One's upright runs 7.5 below the bottom bar (a foot to y 106); a corner moved down 4.6 would pull the level leg 3 off its middle, so the corner stays where the legs' middles meet and the foot is not drawn.
+虫 6 ㇔: FIX left. The tear curves (slope 1 to x 91, then straight down to its tip at y 100); one L cannot hold both the middle and the tip, so the end is at the tip and the line is 1.0 off at 66%.
+虫 5 ㇀, 虹 5 ㇀, 蚊 5 ㇀, 藻 6 ㇀: the ink has a flat head before the rising body; a straight L along the body leaves the brush's start cap a little below/left of Klee One's head (brush's fault, the line is on the body's middle).
+虞 1 ㇑, 虜 1 ㇑: info.mjs gives a leg down and to the right below the bar; the ink has none (the ㇟ head below is a separate stroke), written as one M L ending in the ㇖.
+藻 3 ㇑: the right upright of 艹 is vertical at the top and slants left below; written as M Q since a straight L is 1.2 off the ink.

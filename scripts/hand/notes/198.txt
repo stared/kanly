@@ -1,0 +1,2 @@
+褐 11 ㇆: FIX 'end: 1.0 of ink ahead' left: the hook's tip touches the bottom of ㄴ (stroke 13) and the checker reads that bar as ink ahead; moving the end on 2.7 changed nothing, the end is at Klee One's tip (x73 ink 95.1, y94 ink 73.1).
+西 5 ㇟: info gives ㇟ but Klee One's ink has no hook up at the end of the level leg (x85 ink only 68.5-70.7), so it is written M L C L, without the last L.

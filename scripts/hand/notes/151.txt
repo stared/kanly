@@ -1,0 +1,2 @@
+畀 all strokes: Klee One has no glyph (ruler.py and sprawdz.py fail, the picture shows only empty boxes); written by hand from Klee One's 界 (its 田, strokes 1-5 same lines) and the 畀 at the bottom of 鼻 (bar and legs, heights spread to 54..105); unchecked against ink.
+畐 all strokes: Klee One has no glyph (ruler.py and sprawdz.py fail); written by hand from the 畐 under 宀 in Klee One's 富, its heights spread to 13..105 keeping x and slopes; unchecked against ink.

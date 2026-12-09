@@ -1,0 +1,4 @@
+氺 all: Klee One has no glyph for 氺 (ruler.py and sprawdz.py fail on it); the lines are KanjiVG's as info.mjs gives them, in the brief's segments, unchecked against any ink
+氵 3, 氾 3, 汁 3, 求 4 (㇀): the brush's round start pokes 1-2 below and left of Klee One's flat, slanted head at the lower left; the line runs through the ink's middle, the shape of the head is the brush's
+氷 5, 求 6 (㇏): the brush's end pokes up and right past Klee One's tip though the end is 0.5 short of it as the rule says; brush's fault
+氾 5 (㇟): the sharp hook corner makes a pointed heel just outside Klee One's rounded heel; the corner is where the checker puts it (moved up so 1.6 of ink lies beyond it)

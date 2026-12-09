@@ -1,0 +1,5 @@
+攻 3 ㇀: Klee One lands this stroke with a flat head (x 5-10 nearly level) before it rises; one straight L through the ink's middle starts below that head, so the brush's round start pokes out under the blue outline at the lower left. Line kept on the middle (rule 10).
+政 5 ㇀: same as 攻 3: flat landing head; the straight line's start sits low in the head and the round start pokes out at the lower left.
+救 4 ㇀: same as 攻 3: flat landing head; the start pokes out at the lower left.
+改 3 ㇟: the ink has no hook at the end of the level leg (only a slight thickening at x 44-48), so it is written M L C L without the last L (rule 10).
+敏 3 ㇛: written as the left side of 毋 and the whole bottom bar to its free end at x 60.5 (as KanjiVG has it); info.mjs's extra leg down to 45.8,97 belongs to the ㇆ and is not ink of this stroke.

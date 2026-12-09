@@ -1,0 +1,3 @@
+茨 5 ㇀: Klee One's head turns left-up below the line (ink to x6.6, y81); a straight M L through the middle cannot follow it, so the round start pokes slightly below the outline's head; line kept on the body's middle.
+荒 6 ㇄: FIX left on the corner (wants it 2.3 higher). Klee One rounds the outer lower-left corner, so the down leg's ink stops at y63.8 while the bottom leg's middle is at y63; a corner at y60.7 would put the bottom leg 2 off its middle. Corner kept at y63, so the red corner pokes a little past the rounded blue one.
+荘 6 ㇀: like 茨 5, Klee One's head turns flat to the left (ink to x7.8, y88-90); the straight line through the body's middle starts at x10.2, and its round start pokes slightly below the outline's head.

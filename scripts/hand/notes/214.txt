@@ -1,0 +1,2 @@
+輝 9 ㇐: FIX 'ink ahead of end' left: the ink ahead is the tip of the ㇖ hook touching the bar's end (neck at x90-91); the bar itself stops at x~90 with its end bump
+輝 6 ㇙: the brush's head of the second leg pokes up-left as a lump at (24.5,89.5) above Klee One's corner; line follows the ink, brush head shape

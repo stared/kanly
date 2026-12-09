@@ -1,0 +1,5 @@
+身 6, 躬 6, 踪 7, 踏 7, 蹴 7, 躍 7 ㇀: the ink starts with a flat head and then rises (the line bows), one L cannot follow both; the line follows the rising body, so the brush's round start sits a little below Klee One's flat head.
+躬 10 ㇉: kind not in rule 1; written M L L C L (down, level, the right leg as a slightly bowed C, hook).
+身 2 ㇑: info.mjs gives a curve; the ink is straight with its head bulging left, written as one L.
+躍 15 ㇑ of 隹: its head shows about 0.5 above the ㇒'s edge; marked ^ (start on the ㇒'s middle), not v.
+軌 9 ㇈: the down leg and the round bottom are one C as rule 1 asks; the bottom of the red sits about 0.5 under Klee One's.

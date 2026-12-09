@@ -1,0 +1,3 @@
+贈 10: the left side of the upper box of 曽 has a head that pokes up-left to x 45 in Klee One; the line starts at the stroke's middle (48.5,27.0), so the drawn head is smaller there.
+赴 9: the ㇔ bows (up to 1.3 off a straight line between its ends); written as one L fitted through its middle part, starting inside the ㇑ (^) because its ink runs on into the ㇑.
+走 7, 赴 7, 起 7: info.mjs gives the ㇏ a separate first leg; the ink shows one sweep whose head is hidden in the ㇒, so it is one C marked ^.

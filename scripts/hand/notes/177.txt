@@ -1,0 +1,2 @@
+罔 8 ㇄: corner FIX left (wants 2.2 higher); the bottom leg's ink middle is at y 81 from x 43 to 61, the corner's ink is rounded so only 1 lies below; moving it up takes the bottom leg 1.2 off the ink
+罪 9 ㇀: the ink rises in a slight arc from a pressed head; M L cannot follow it, start set between the head and the line (brush pokes a little below-left of Klee's head)

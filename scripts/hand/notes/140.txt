@@ -1,0 +1,7 @@
+all ten, stroke 3 ㇀: start at the ink's edge as the checker wants, but the brush's round head pokes out below-left of Klee One's slanted cut; a brush matter, line kept on the ink.
+漫 14 ㇏: Klee One's ㇏ head stands apart below the 又 level bar (a gap in the picture), so the start is free at its own head; the checker accepted it only there, ^ on the bar left "no ink at 8%".
+潔 5 ㇑: info.mjs gives a leg turning up-right at the bottom; the ink has none, the upright ends in the ㇀ (stroke 7), written as ㇑| ending on that ㇀'s middle.
+潔 7 ㇀: the ink bows (slope from 0.21 to 0.36); written straight as ㇀ is M L, up to ~0.8 off the middle near x46.
+潟 4/5: the ㇒ ends in the head of the left upright; ㇒ marked |, the upright left unmarked (its own head is visible beside the ㇒'s end, no other stroke starts at it).
+澄 7 ㇏: starts free at its own head (64.4,23.2), apart from the ㇇ corner; ㇒ 6 and ㇒ 8 end in it (|).
+澄 14 ㇒: its tip runs into the bottom ㇐, so it ends | on that bar's middle.

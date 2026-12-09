@@ -1,0 +1,3 @@
+覆 12 (㇑ left side of 日 in 复): marked ^ not h: in Klee One its head runs into the ㇒ (stroke 10) above it, so it starts on that ㇒'s middle line; the ㇕ still starts on its middle line.
+規 4 (㇔ of 夫): the ink bows (steeper at the head, flatter at the tail ending at x 47.7); one straight L between the two passes the checker but cannot follow the bow exactly.
+覚 12, 視 11, 覧 17, 親 16, 観 18, 規 11 (㇟ of 見): the brush's heel at the hook corner comes out wider than Klee One's thin hook; the line is on the ink, so this is the brush's doing.
