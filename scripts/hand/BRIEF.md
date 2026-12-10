@@ -16,7 +16,7 @@ only into the output directory you are given. Never use rm. No installs. H = scr
   for each run of ink its middle and (thickness), or [from..to] when the run is long. Step 1.5 for small parts.
 - `uv run -q $H/sprawdz.py p.txt p.json 木口` — converts your text to JSON and checks every stroke. For each rule
   broken it prints a line `FIX: …` that says what to move and by how much. This is the acceptance test.
-- `S=560 node $H/naniesione.mjs /abs/p.json $H/brush.wip.ts /abs/out.png 木口 2` — picture: your drawing (red) under
+- `S=560 node $H/naniesione.mjs /abs/p.json src/brush.ts /abs/out.png 木口 2` — picture: your drawing (red) under
   Klee One's outline (blue). Absolute paths. Read the PNG. At most 6 kanji a picture.
 
 ## Format
