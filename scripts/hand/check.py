@@ -4,7 +4,7 @@
 # ///
 # your.txt -> your.json, and a check of every stroke against Klee One's ink and against the rules of the brief.
 # Prints, per stroke, either "ok" or one FIX line per rule broken, saying what to change and by how much.
-# usage (from the root of the repository): uv run -q sprawdz.py your.txt your.json [kanji]
+# usage (from the root of the repository): uv run -q check.py your.txt your.json [kanji]
 import sys, json, re
 sys.path.insert(0, 'scripts')
 import numpy as np, klee_lines as K

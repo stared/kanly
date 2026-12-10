@@ -1,5 +1,5 @@
 // one place close up: the drawing (pink, its middle lines black, numbered) under Klee One's edge (blue)
-// usage: node miejsce.mjs json brush out.png char x y size [json2 brush2 ...]  (several states side by side)
+// usage: node closeup.mjs json brush out.png char x y size [json2 brush2 ...]  (several states side by side)
 import { readFileSync, writeFileSync } from 'node:fs'
 import { createRequire, stripTypeScriptTypes } from 'node:module'
 const repo = process.cwd()

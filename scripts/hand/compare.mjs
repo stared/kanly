@@ -1,4 +1,4 @@
-// two sets of lines side by side under Klee One's outline. usage: node por.mjs out.png brush chars "nameA" a.json "nameB" b.json
+// two sets of lines side by side under Klee One's outline. usage: node compare.mjs out.png brush chars "nameA" a.json "nameB" b.json
 import { readFileSync, writeFileSync } from 'node:fs'
 import { createRequire, stripTypeScriptTypes } from 'node:module'
 const repo = process.cwd()
@@ -10,7 +10,7 @@ const font = readFileSync(repo + '/data/raw/fonts/KleeOne.ttf').toString('base64
 const h = `<!doctype html><meta charset=utf8><style>@font-face{font-family:K;src:url(data:font/ttf;base64,${font})}
 body{margin:12px;background:#fff;font:bold 20px sans-serif;width:max-content}#g{display:grid;grid-template-columns:repeat(${2 * (sets.length + 1)},auto);gap:6px;margin-top:10px}
 .c{border:1px solid #999;text-align:center;font:13px sans-serif}svg{width:${S}px;height:${S}px;display:block}text{font:109px K}.o{fill:none;stroke:#0044ff;stroke-width:.3}.f{fill:#ff8a8a}</style><body>
-<div>CZERWONE: rysunek z linii prosto od agenta (bez dopasowania). NIEBIESKA LINIA: krawędź wzoru (Klee One)</div><div id=g></div><script>${brush}
+<div>RED: drawn from the lines as written (not fitted). BLUE LINE: Klee One's edge</div><div id=g></div><script>${brush}
 const SETS=${JSON.stringify(sets)},ks=${JSON.stringify([...chars])}
 const sv=x=>'<svg viewBox="-4 -4 117 117">'+x+'</svg>'
 for(const k of ks){let r='<div class=c>'+sv('<text x="0" y="95.92">'+k+'</text>')+'WZÓR</div>'

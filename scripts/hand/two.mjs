@@ -1,4 +1,4 @@
-// two drawings of each kanji side by side. usage: node dwa.mjs out.png "title" "nameA" a.json brushA "nameB" b.json brushB [perRow]
+// two drawings of each kanji side by side. usage: node two.mjs out.png "title" "nameA" a.json brushA "nameB" b.json brushB [perRow]
 import { readFileSync, writeFileSync } from 'node:fs'
 import { createRequire, stripTypeScriptTypes } from 'node:module'
 const repo = process.cwd(), puppeteer = createRequire(repo + '/package.json')('puppeteer-core')

@@ -14,9 +14,9 @@ only into the output directory you are given. Never use rm. No installs. H = scr
   coordinates are off by up to 3 and it has extra legs the ink does not have: never copy a number from it.
 - `uv run -q $H/ruler.py 木 3` — where the ink is, along level lines (every 3 units of y) and along upright lines:
   for each run of ink its middle and (thickness), or [from..to] when the run is long. Step 1.5 for small parts.
-- `uv run -q $H/sprawdz.py p.txt p.json 木口` — converts your text to JSON and checks every stroke. For each rule
+- `uv run -q $H/check.py p.txt p.json 木口` — converts your text to JSON and checks every stroke. For each rule
   broken it prints a line `FIX: …` that says what to move and by how much. This is the acceptance test.
-- `S=560 node $H/naniesione.mjs /abs/p.json src/brush.ts /abs/out.png 木口 2` — picture: your drawing (red) under
+- `S=560 node $H/overlay.mjs /abs/p.json src/brush.ts /abs/out.png 木口 2` — picture: your drawing (red) under
   Klee One's outline (blue). Absolute paths. Read the PNG. At most 6 kanji a picture.
 
 ## Format
@@ -80,14 +80,14 @@ bend points).
 ## Work, per kanji
 1. info.mjs and the ruler (step 3; step 1.5 where strokes are short or close).
 2. Write every stroke by the rules.
-3. Run sprawdz.py. Apply each FIX as it says. Repeat until it prints `0 to fix`. A FIX you believe is wrong for this
+3. Run check.py. Apply each FIX as it says. Repeat until it prints `0 to fix`. A FIX you believe is wrong for this
    stroke (the checker cannot read a place where two strokes run side by side) you may leave, with one line in
    notes.txt saying which and why. At most four rounds a kanji.
 4. Make the picture and compare these five things, in this order, fixing the line where they differ: (a) every free
    end reaches Klee One's tip and does not pass it; (b) no gap and no lump where a stroke meets another; (c) each sweep
    bends as Klee One's does along its whole length; (d) corners and hook heels do not poke out of the blue outline;
-   (e) parallel strokes are as far apart as in Klee One. Then run sprawdz.py once more.
+   (e) parallel strokes are as far apart as in Klee One. Then run check.py once more.
 
 ## Output
-`p.txt` (all your kanji), `p.json` (from sprawdz.py), `notes.txt` (one line per doubt: kanji, stroke number, what and
+`p.txt` (all your kanji), `p.json` (from check.py), `notes.txt` (one line per doubt: kanji, stroke number, what and
 why; empty file if none). Report back one line: kanji done, FIX lines left, lines in notes.txt.

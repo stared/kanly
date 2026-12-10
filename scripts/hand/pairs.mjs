@@ -1,4 +1,4 @@
-// pairs: Klee One (left, black) and the drawing (right), kanji after kanji.  usage: node pary.mjs json brush out.png "title" [perRow]
+// pairs: Klee One (left, black) and the drawing (right), kanji after kanji.  usage: node pairs.mjs json brush out.png "title" [perRow]
 import { readFileSync, writeFileSync } from 'node:fs'
 import { createRequire, stripTypeScriptTypes } from 'node:module'
 const repo = process.cwd()

@@ -3,7 +3,7 @@
 // angle between the two edges there (degrees), and the same from the drawing's edge to Klee One's (a bump Klee One
 // does not have). A place with no edge of the other within REACH units counts as 90° (something touches or is missing).
 // Runs of points over MIN degrees are gathered into places, each with its length and mean angle, worst first.
-// usage: node oko.mjs json brush out.png [chars]    env TOP (places listed and shown close), Z
+// usage: node edges.mjs json brush out.png [chars]    env TOP (places listed and shown close), Z
 import { readFileSync, writeFileSync } from 'node:fs'
 import { createRequire, stripTypeScriptTypes } from 'node:module'
 const repo = process.cwd()
@@ -16,8 +16,8 @@ const h = `<!doctype html><meta charset=utf8><style>@font-face{font-family:K;src
 body{margin:8px;background:#fff;font:15px sans-serif;width:max-content}h1{font:bold 17px sans-serif;margin:4px 0 8px}
 #a,#b{display:grid;gap:4px}#a{grid-template-columns:repeat(4,auto)}#b{grid-template-columns:repeat(4,auto);margin-top:14px}
 canvas{display:block;border:1px solid #999}figure{margin:0}figcaption{font:14px sans-serif;padding:2px 0 6px}</style><body>
-<h1>KIERUNEK KRAWĘDZI: gdzie krawędź rysunku biegnie pod innym kątem niż krawędź wzoru (Klee One). Szare: tusz wzoru. Czarna linia: krawędź rysunku. Żółte: 8–15°, pomarańczowe: 15–25°, czerwone: ponad 25° albo brak krawędzi</h1>
-<div id=a></div><h1>NAJGORSZE MIEJSCA Z BLISKA. Niebieska linia: krawędź wzoru. Czarna linia: krawędź rysunku</h1><div id=b></div><script>${brush}
+<h1>DIRECTION OF THE EDGE: where the drawing's edge runs at another angle than Klee One's. Grey: Klee One's ink. Black line: the drawing's edge. Yellow: 8–15°, orange: 15–25°, red: over 25° or no edge</h1>
+<div id=a></div><h1>THE WORST PLACES CLOSE UP. Blue line: Klee One's edge. Black line: the drawing's edge</h1><div id=b></div><script>${brush}
 const G=${JSON.stringify(G)},Z=${Z},M=4,N=(109+2*M)*Z,BL=0.3*Z,REACH=0.7*Z,MIN=8;window.places=[]
 const mk=(n,z,ox,oy)=>{const c=document.createElement('canvas');c.width=c.height=n;const x=c.getContext('2d',{willReadFrequently:true});x.setTransform(z,0,0,z,-ox*z,-oy*z);return [c,x]}
 const ours=(x,k)=>{const g=G[k];g.d.forEach((d,i)=>x.fill(new Path2D(outline(d,g.t[i],g.w,g.e?.[i])),'nonzero'))}
@@ -42,7 +42,7 @@ for(const k of ${JSON.stringify(ks)}){const g=G[k],K=field(x=>{x.font='109px K';
  const R=Math.round(0.4*Z),seen=new Uint8Array(N*N)
  for(let i=0;i<N*N;i++)if(bad[i]>=MIN&&!seen[i]){const st=[i];seen[i]=1;let n=0,sx=0,sy=0,sum=0,mx=0;while(st.length){const j=st.pop();n++;sx+=j%N;sy+=j/N|0;sum+=bad[j];mx=Math.max(mx,bad[j]);const jx=j%N,jy=j/N|0;for(let dy=-R;dy<=R;dy++)for(let dx=-R;dx<=R;dx++){const q=(jy+dy)*N+jx+dx;if(q>0&&q<N*N&&bad[q]>=MIN&&!seen[q]){seen[q]=1;st.push(q)}}}
   const px=sx/n/Z-M,py=sy/n/Z-M;let b=0,bd=1e9;for(let j=0;j<S.length;j++){const dd=(S[j][0]-px)**2+(S[j][1]-py)**2;if(dd<bd){bd=dd;b=j}}
-  const [, ,si,q,L]=S[b],where=q<Math.min(6,L/3)?'początek':q>L-Math.min(6,L/3)?'koniec':'środek ('+Math.round(100*q/L)+'%)'
+  const [, ,si,q,L]=S[b],where=q<Math.min(6,L/3)?'start':q>L-Math.min(6,L/3)?'end':'middle ('+Math.round(100*q/L)+'%)'
   if(n/Z>=0.6)places.push({k,x:px,y:py,len:n/Z,mean:sum/n,max:mx,score:sum/Z,name:k+' '+(si+1)+' '+g.t[si]+' '+where})}
  const f=document.createElement('figure');f.append(c);const cap=document.createElement('figcaption');cap.textContent=k;f.append(cap);document.getElementById('a').append(f)}
 places.sort((p,q)=>q.score-p.score)
@@ -51,7 +51,7 @@ for(const p of places.slice(0,${TOP})){const V=14,z=30,[c,x]=mk(V*z,z,p.x-V/2,p.
  const [c2,x2]=mk(V*z,z,p.x-V/2,p.y-V/2);ours(x2,p.k);const D=x2.getImageData(0,0,V*z,V*z).data,n=V*z;x.setTransform(1,0,0,1,0,0);x.fillStyle='#000'
  for(let y=1;y<n-1;y++)for(let xx=1;xx<n-1;xx++){const i=y*n+xx;if(D[i*4+3]>127&&(D[(i-1)*4+3]<=127||D[(i+1)*4+3]<=127||D[(i-n)*4+3]<=127||D[(i+n)*4+3]<=127))x.fillRect(xx-1,y-1,2.5,2.5)}
  x.setTransform(z,0,0,z,-(p.x-V/2)*z,-(p.y-V/2)*z);x.strokeStyle='#0050ff';x.lineWidth=0.09;x.font='109px K';x.strokeText(p.k,0,95.92)
- const f=document.createElement('figure');f.append(c);const cap=document.createElement('figcaption');cap.textContent=p.name+': średnio '+p.mean.toFixed(0)+'°, na długości '+p.len.toFixed(1);f.append(cap);document.getElementById('b').append(f)}
+ const f=document.createElement('figure');f.append(c);const cap=document.createElement('figcaption');cap.textContent=p.name+': mean '+p.mean.toFixed(0)+'°, over a length of '+p.len.toFixed(1);f.append(cap);document.getElementById('b').append(f)}
 window.done=1}
 go()
 </script>`
@@ -61,7 +61,7 @@ const p = await b.newPage(); p.on('pageerror', e => console.log('ERR', e.message
 await p.setViewport({ width: 1800, height: 1200, deviceScaleFactor: 1 })
 await p.goto('file://' + out.replace('.png', '.html')); await p.waitForFunction('window.done', { timeout: 300000 })
 const pl = await p.evaluate(() => window.places)
-for (const r of pl.slice(0, +(process.env.LIST ?? 40))) console.log(r.name.padEnd(22), 'śr.', r.mean.toFixed(0).padStart(2) + '°', 'max', r.max.toFixed(0).padStart(2) + '°', 'dł.', r.len.toFixed(1), ' (' + r.x.toFixed(0) + ',' + r.y.toFixed(0) + ')')
+for (const r of pl.slice(0, +(process.env.LIST ?? 40))) console.log(r.name.padEnd(22), 'mean', r.mean.toFixed(0).padStart(2) + '°', 'max', r.max.toFixed(0).padStart(2) + '°', 'dł.', r.len.toFixed(1), ' (' + r.x.toFixed(0) + ',' + r.y.toFixed(0) + ')')
 const tot = {}; for (const r of pl) tot[r.k] = (tot[r.k] ?? 0) + r.score
-console.log('stopnie × długość na znak:', Object.entries(tot).map(([k, v]) => k + ' ' + v.toFixed(0)).join('  '))
+console.log('degrees × length a kanji:', Object.entries(tot).map(([k, v]) => k + ' ' + v.toFixed(0)).join('  '))
 await p.screenshot({ path: out, fullPage: true }); await b.close()
