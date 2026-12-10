@@ -61,7 +61,7 @@ const p = await b.newPage(); p.on('pageerror', e => console.log('ERR', e.message
 await p.setViewport({ width: 1800, height: 1200, deviceScaleFactor: 1 })
 await p.goto('file://' + out.replace('.png', '.html')); await p.waitForFunction('window.done', { timeout: 300000 })
 const pl = await p.evaluate(() => window.places)
-for (const r of pl.slice(0, +(process.env.LIST ?? 40))) console.log(r.name.padEnd(22), 'mean', r.mean.toFixed(0).padStart(2) + '°', 'max', r.max.toFixed(0).padStart(2) + '°', 'dł.', r.len.toFixed(1), ' (' + r.x.toFixed(0) + ',' + r.y.toFixed(0) + ')')
+for (const r of pl.slice(0, +(process.env.LIST ?? 40))) console.log(r.name.padEnd(22), 'mean', r.mean.toFixed(0).padStart(2) + '°', 'max', r.max.toFixed(0).padStart(2) + '°', 'len', r.len.toFixed(1), ' (' + r.x.toFixed(0) + ',' + r.y.toFixed(0) + ')')
 const tot = {}; for (const r of pl) tot[r.k] = (tot[r.k] ?? 0) + r.score
 console.log('degrees × length a kanji:', Object.entries(tot).map(([k, v]) => k + ' ' + v.toFixed(0)).join('  '))
 await p.screenshot({ path: out, fullPage: true }); await b.close()
