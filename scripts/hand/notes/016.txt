@@ -1,7 +1,0 @@
-俞: Klee One has no glyph for it (ruler.py and tools2.py fail; the blue outline in a.png is another font), so no ink could be read; the lines are the placement info.mjs gives, tidied by hand (㇏ as one arc, the two inner ㇐ run from the left side to the ㇆, marks guessed as in 月) and unchecked against ink.
-俊 ㇜: Klee One's corner has a foot reaching left to x 37 that one corner point cannot give; the corner is put at 43,38.8 where the two middle lines meet, and the end of its level part runs into the ㇔ so its tip (taken as x 83) could not be read.
-俊 ㇟: written with a free start at y 38.8, since the ruler shows a gap of about 1 between it and the level part of ㇜ above (x 73: ink to 37.7, then from 38.8); the end has almost no hook in Klee One, only a slight rise, written as a flat arc.
-保 ㇑ of 木: its head touches the bottom of the box from below (ink from about y 43); marked ^ and started at the box's bottom middle line, v would be the other reading.
-促 ㇑ (6th): marked + and ended on the middle of the long ㇏, which it reaches in Klee One (info.mjs stops it earlier).
-促 ㇏ and 俵 ㇙: 促's ㇏ has a flat start left of the ㇒, written as a short L before the arc; 俵's ㇙ has a foot left of its corner (to x 39) that the line does not follow.
-俵 ㇒ (7th) and ㇏: both set off from nearly the same point under the long ㇐ (x 62.6-62.8); the starts are hidden in the ㇐ and ㇑ and could not be read apart.

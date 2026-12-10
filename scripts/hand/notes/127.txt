@@ -1,2 +1,0 @@
-殴 4 ㇗: in Klee One the left side of 区 runs about 8.5 below the bottom stroke (to y 97); one M L L path cannot show that tail, so the corner stays where the two middle lines meet (16.1,88.3) and the corner FIX is left.
-段 5 ㇀: the head of the stroke in Klee One sits about 1.5 higher than the straight line through its body; the start (6.0,83.2) is a compromise between the two, and the head of the drawing still pokes a little below the outline.

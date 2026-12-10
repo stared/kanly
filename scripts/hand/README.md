@@ -10,9 +10,9 @@ The app draws from `lines.json` (the build copies what it needs to `src/data/str
   one (电 from 亀, 甶 from 鬼, 蒦 from 獲), then moved and scaled to where the app draws the part (`czesci.mjs`).
 - `BRIEF.md`, `examples.txt`: the rules a writer follows, each with a number, and eleven finished kanji.
   `sprawdz.py` checks a writer's text against the ink and the rules and says what to move and by how much.
-- `written/`: the text as written, ten kanji a file, and `notes/`: what the writer was unsure of. Files 001 to 094
-  were written by Claude Fable 5.2 under an earlier brief (free ends placed otherwise: the fit moves them); 095 to
-  245 and r01 to r09 by Claude Opus 5.5 under this one.
+- Who wrote what: 855 kanji by Claude Fable 5.2 under an earlier brief (free ends placed otherwise), the rest by
+  Claude Opus 5.5 under this one, 38 fitted to the font (`fitted38.json`). The texts as written are in this
+  branch's history (commit 0067dd4, `written/` and `notes/`).
 - `src/brush.ts`: the brush these are drawn with. A stroke with corners is one outline; a corner's shape is laid by
   the leg that arrives and the leg that leaves. Where the brush is pressed anew (糸 食) the line starts again (a second
   M) behind the corner; that head is not right yet (too thin in 食, a beak on top).

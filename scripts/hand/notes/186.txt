@@ -1,3 +1,0 @@
-致 6 ㇀: Klee One's rising stroke bows (flatter at its start, steeper at its end); a straight M L leaves a little red under its start
-興 6 ㇕: FIX on the corner left as is: going level past it the checker runs into the head of stroke 11 (starts at x 72.8, a hair away); read from the ruler, the level's own ink ends at 72.5, 2.9 past the corner
-舄 all: Klee One has no 舄 (ruler.py and sprawdz.py fail on its glyph); the lines are written by hand from KanjiVG's order and proportions, checked by nothing; the picture's blue is another font of a different shape

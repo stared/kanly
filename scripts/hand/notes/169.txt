@@ -1,6 +1,0 @@
-籠 13 ㇕: Klee One's ink has a hook at the foot of 月 (to 30.8,94.0), so the line is written with it as M L L L; the kind ㇕ says 2 segments, the checker's FIX on segment count is left.
-籠 19 ㇟: Klee One's final hook bows (x 101.0 at y91, 102.6 at y79) and its heel is rounded; a straight hook leg cannot keep both the heel rule and the middle near its top, FIX at 86% left; the red heel pokes slightly right of the outline.
-簡 6 ㇒: info gives ㇒ but the ink is a short dot down-right under the bar (as ㇔); written as M C with a slight bow, kind letter kept.
-簿 6/16 ㇔: info's lines for these dots were swapped in place; stroke 6 written on the 竹 dot under the right bar, stroke 16 on the dot of 甫 above its bar, as the stroke order says.
-簿 9 ㇀: Klee One's head of the rising stroke turns left (blob at x10-19, y97); the straight line starts at the bottom edge and the round start pokes out below-left of the outline.
-篤 12 ㇆: the hook heel pokes a little below the outline; moving the corner up makes the hook leave the ink's middle (checker), so the corner stays.

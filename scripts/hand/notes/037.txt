@@ -1,8 +1,0 @@
-卵 ㇙: in Klee One the rising part starts with a foot at about (7.5,76.5), left of the upright (x 21); as one stroke with its corner at (21.3,75) that foot is not drawn.
-厶 ㇜: the same: Klee One's lower stroke starts at about (11.5,91), left of where the slanted part arrives (26,90); the corner is put at (26.2,90.2) and the foot to its left is missing.
-厂 厄 厓 厘 厚 原 厳: the head of ㇒ shows above the top ㇐ in Klee One, so ㇒ is written with a free start above it (h) and ㇐ sets off from its middle line (^); the top-left corner depends on the brush handling this well.
-厚 ㇁: marked v, its head shows beside the hook of ㇖, which ends on it (|); not sure v is the right mark, none left a pointed head above the hook.
-原 ㇔ (third stroke): its head almost touches the top ㇐ (a gap of about 0.5 in the ruler), written as a free start; it could be ^.
-卵 卸 厄 ㇆ and 原 ㇚ 厚 ㇁ hooks: the hook is thick at the corner, so the corner point is a compromise between the hook's middle line and not poking out below (within about 1 unit).
-厓 second ㇑: starts just under the middle ㇐ (gap about 1), written with a free start.
-卸 ㇀ and 厳 ㇀: the brush's round start is a little larger than Klee One's cut head and shows at the lower left; the start is at the ink's edge as the brief asks.

@@ -1,8 +1,0 @@
-市 stroke 1: kind ㇚ looks wrong, Klee One shows a short upright stroke with no hook; kept the kind, written as one straight segment ending on the ㇐ (mark |)
-巴 巷: the left side ㇟ is written last but its head shows above the top stroke, so ㇟ is h and ㇕ sets off from it (+); the bottom ㇐ sticks out past the right side (^)
-巻 巽: the box has no left side; the ㇟ head shows above the lower ㇐, so ㇟ is h and that ㇐ is ^ (it sets off from the ㇟ head); ㇕ has a free start and ends on the ㇐ (|)
-巻 stroke 1 and 巽 stroke 12 (㇔), 帆 ㇔, 帚 stroke 4: Klee One's dot is wider than the brush draws (7 to 8 against 5), so the outline stays outside the drawing at the head
-希 stroke 3 (㇒): written as two arcs (short downward start, then the sweep), up to about 0.8 off the ink's middle near the turn under the ㇐
-帆 stroke 2 (㇆): the hook tip touches the middle upright; left free (ink ahead of end is that upright)
-布 希 stroke 3/5 (left side ㇑h): its head is hidden in the ㇒ sweep, the start height (51.6 / 61.8) is estimated
-帚 stroke 5 (㇖): start set inside the dot ㇔ (^); its end does not reach the box below, left free

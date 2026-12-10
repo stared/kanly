@@ -1,9 +1,0 @@
-唇 ㇙ (stroke 5): in Klee One the rising part starts far left of the upright, at about (23,70), and crosses its foot; two segments (down to 39.2,65.5, then up to 62.3,58) cannot cover that spur of about 15 units, and the brush draws round blobs left of the acute corner. A third segment back to the left tip was tried and made the blobs worse.
-唇 ㇐ (stroke 1) and ㇒ (stroke 2): the head of ㇒ shows above the left end of ㇐, so ㇒ has a free start and ㇐ is written ^ from inside it, though ㇐ is drawn first; 唐 strokes 2 and 3 the same way.
-唆 ㇜ (stroke 4): Klee One's turn has a pointed tip to the left reaching x 41; the corner is put at (46.5,38.9) and the brush adds blobs left of it at this acute angle; the corner place is a compromise.
-唆 ㇟ (stroke 7): Klee One shows a rounded turn and no hook (more like ㇗); written as down, one Q for the turn, then right; kind kept.
-唆 ㇔ (stroke 5): the dot bends downwards at its end, written as one Q, not a straight line.
-唆 ㇇ (stroke 9) and ㇏ (stroke 10): both written ^, setting off from inside the ㇒ of stroke 8; where exactly the heads lie under it is a reading of the picture, not of the ruler.
-哲 ㇀ (stroke 3): the start has a blob lower than the line of the body; start put at (11.6,48.6), inside the ink's edge, so the round start does not stick out.
-唐 ㇑ (stroke 7): starts free at y 28.6, a gap of about 2 under the long ㇐; its end is written | on stroke 6, though the ink reaches that stroke's lower edge.
-員, 唄 ㇒: the head in Klee One is wider than the brush's to the upper right; line kept through the middle of the body.

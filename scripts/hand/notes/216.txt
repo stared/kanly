@@ -1,2 +1,0 @@
-返 1-2: in Klee One the head of the ㇒ (stroke 2) sticks up above the top bar, so the bar (stroke 1) is ^ starting on the ㇒'s middle line and the ㇒ is h; the reverse of the stroke order.
-迭 1: the ㇒ ends against the top edge of the long bar (stroke 3) near the bar's left tip; marked | with its end inside the bar, not on the bar's middle line, which would put it past the bar's head.

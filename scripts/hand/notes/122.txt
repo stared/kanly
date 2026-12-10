@@ -1,2 +1,0 @@
-桼 all strokes: Klee One has no glyph for 桼 (ruler.py crashes, the picture shows boxes), so no ink could be read; the lines follow info.mjs's shapes with extra legs dropped and are unchecked; sprawdz.py crashes on it, so it was run on the other nine only.
-梅 stroke 7 ㇛: the ink is a ㇗-like stroke (down, then level to the right past the right side), not a ㇛; kept the kind, wrote M L L as the ink shows.

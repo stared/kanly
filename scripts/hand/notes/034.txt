@@ -1,8 +1,0 @@
-卂: Klee One has no glyph for it (ruler and tools2 fail, the picture shows another font's outline); the three strokes are written by hand without ink to measure, placed after the rough machine line only - not checked against Klee One.
-匹 区 医 匿 ㇗: in Klee One the upright goes on 7-10 units below the bottom line (to y 100-105) as a stub; one ㇗ with its corner where the middle lines meet cannot show it, so the stub is left undrawn.
-匹 区 医 匿 top ㇐ and ㇗: the upright's head shows about 2 above the top line, so ㇗ is marked h (free start) and the top ㇐ is ^ starting on the upright's middle line, as in a box, though ㇐ is drawn first.
-匹 ㇟: its end in Klee One is a plain stopped end like a ㇐ (small bump on top), no hook upwards; written without a hook, so the brush may thin the end where the ink stays full.
-匸 ㇄ and 匹 ㇟: the corner is rounded in Klee One, written as a short C between the two straight parts (three segments for two movements).
-区 ㇔ and 医 ㇔: long strokes that look like a right sweep ㇏ rather than a dot; kind kept. 医 ㇔ starts inside the crossing of ㇐ and ㇒ (marked ^).
-匿 fourth stroke ㇑ (right upright of the grass top): leans left and thins towards its lower end like a short ㇒; kind kept, the drawn end is fuller than the ink.
-匿 box: the left side goes about 5 below the bottom stroke, the bottom stroke sticks out 2 past the right side (so ㇑h, ㇕+, ㇐^).

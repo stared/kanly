@@ -1,4 +1,0 @@
-是 1 ㇚: info gives a hook, Klee One's left side of 日 has none; it runs straight down past the bottom bar to y 49.6, written as one straight line M L
-昷 all: Klee One has no glyph for 昷 (ruler.py and sprawdz.py fail on it); info.mjs puts it in the right part of the box (x 28 to 104, the 日 at x 46 to 85), so lines were laid by eye on the full box after the fallback outline in the picture, with Klee One's box habits; unchecked
-显 all: Klee One has no glyph for 显 (ruler.py and sprawdz.py fail on it); info.mjs squeezes it into the left half (x 5 to 56), so lines were laid by eye on the full box after the fallback outline in the picture; unchecked
-sprawdz.py on the whole p.txt stops with an error at 昷 (no glyph); the count of 0 to fix is from running it on the other eight kanji

@@ -1,6 +1,0 @@
-云 ㇜: Klee One's level part starts with a head that shows 12 units left of the turn (ink to x=15 at y 94-97); the corner is put where the two middle lines meet (27.6,95.2), so that head is not drawn. The slanted part is a Q, as the ink bows by 0.8.
-乳 ㇁: the start (31,56.8) is a free head beside the end of ㇖; the brush's cut start pokes a little above Klee One's outline there.
-乳 ㇖ and 了 ㇇: the hook is ended on the middle line of ㇁ (mark |); in Klee One the head of ㇁ shows beside it, so which stroke "owns" the junction is a judgement.
-争 ㇇ and 亀 ㇇: ended on the top stroke of the box below (mark +), at the point where ㇚/㇟ also sets off.
-乾 ㇈: the slanted part and the lower left turn are two C segments (seven segments in all); the turn at the upper right is put at (88.6,51.5), Klee One's shoulder is wider there.
-亀 ㇑h (first box): its top is hidden under the end of ㇒, start (25.6,30.2) is read by the slope of the side, not seen.

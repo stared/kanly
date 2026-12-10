@@ -1,4 +1,0 @@
-扌 3, 打 3, 払 3, 扱 3: ㇀ starts with a round blob that in Klee One sits above the stroke's line; the brush's round start of the straight line pokes out below-left of it (brush, line kept on the ink's middle)
-扇 7, 扇 10, 扉 8: ㇀ head in Klee One rises up-left of the stroke's line; written as L (a Q to the head tip pushed the brush's start further out); the red start sits below the blue head
-扱 5: ㇋ ends in a thin tail in Klee One; the brush leaves a full round blob there that pokes below the outline (brush)
-房 2, 扇 4, 扉 4: the head at the upper left of 戸 read as the ㇒'s head where it sits over the ㇒'s body (扇, 扉: ㇒ free, ㇕ ^) but as ㇕'s head in 房 (㇕H, ㇒^), where it sits left of the ㇒'s body

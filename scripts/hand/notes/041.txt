@@ -1,6 +1,0 @@
-否 ㇑ (3rd): marked v - its head shows a little at the upper left of the ㇒ (ink at x49, y27-28.5) while the rest is under it; could be ^ instead
-否 ㇔: written as one arc (Q), the long dot bends slightly; start set half a width in, Klee's head there is rounder than the brush's
-君 ㇑ (left side of 口): its head lies partly under the long ㇒ passing there; kept h, start read from the ink's top edge at x37
-吟 ㇇ and 含 ㇇: Klee's sweep stays thick to a blunt tip, the brush thins it, so the outline shows beside the red near the tip
-吏 ㇏: written as a short level lead-in (L) then one C; the lead-in is about 10 units, could be one C alone
-吸 ㇋: four movements (level, down-left, level, sweep); the crossing with ㇏ near (71,77) hides the middle of the sweep there

@@ -1,3 +1,0 @@
-愚 8 ㇀: the ink bows (flat at its start, rising after the middle); written as one L as the rule asks, its start sits about 0.6 below the ink's tip
-慄 13 ㇏: line on the ink's middle, but the brush's outline swells above Klee One's near the tip (the 1.2 fill), brush not line
-慌 9 ㇄: the corner checker wants 2.2+ of ink below the corner, but the level's middle is at 61.6 and the ink's bottom there at 62.5-63; lowering the corner would take the level off its middle, so the FIX is left

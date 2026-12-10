@@ -1,5 +1,0 @@
-戠 all: Klee One has no glyph 戠 (ruler.py and sprawdz.py fail on it); its lines are read from the ink of the right part of 識, where KanjiVG's 戠 sits at the same place, and checked with sprawdz.py as 識 (shiki.txt, 0 to fix); sprawdz.py on p.txt is run naming the other nine kanji.
-戯 6 ㇟: the ink has no hook after the level leg; written M L C L (down, round corner, level), no hook up.
-戯 8 ㇑: info.mjs gives a second leg to the right (to 62,87) that the ink lacks; written as one ㇑ ending in the ㇀ (|).
-戴 11 ㇑: info.mjs gives a second leg to the right (to 64,80) that the ink lacks; written as one ㇑ ending in the bar (|).
-或 5 ㇀, 戯 11 ㇀: the start is at the ink's edge (moving it in gives a FIX), but the brush's round start pokes about 2 left of Klee One's head: the brush's fault.

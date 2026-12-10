@@ -1,8 +1,0 @@
-关: Klee One has no glyph (ruler and tools2 fail on it); lines are the info layout tidied by hand (㇒ set to start in the upper ㇐, ㇏ to start on the ㇒ where the lower ㇐ crosses), not read from ink.
-兹: all four ㇜: in Klee One the short second part has a head that sticks out up-left of where the first part lands; the corner is written where the two middle lines meet, so that head (about 5 units) is not covered.
-兹: Klee One's glyph is much taller than the info layout (the two 幺 reach y 102); lines follow Klee One. First part of each ㇜ written as one Q (it bends slightly), the dots ㇔ as one Q.
-兹: the two upper ㇜ start about 1 unit below the long ㇐ (free start), each ㇜ marked | (first ends on the second ㇜, second ends in the ㇔).
-兵: top ㇒ marked | (ends on the head of the ㇑, which shows above it as a free start); last ㇔ written as one Q because the ink bends.
-兼: the ㇕ ends on the third ㇐ (which sticks out to the right) so marked |; its start is free. The third ㇐ left with no mark.
-典: left ㇑ marked H (ends in the long ㇐); ㇕ + ends in the long ㇐ as well.
-冂 内 円: hook corner set about 1 unit above the ink's lowest point so the brush does not poke out below; 内 ㇔ written as one Q and set off from inside the ㇒ (^).

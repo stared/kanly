@@ -1,9 +1,0 @@
-仏 ㇜: Klee One has a foot sticking out about 10 units to the left of the corner (to x 35 at y 88-92); the corner is written where the two middle lines meet (45.5,90.6), so the foot is not covered.
-仏 ㇜: marked | because its rising end runs into the dot ㇔ at about (92.4,82); end put on the dot's middle line.
-令 ㇇: marked | because the sweep keeps its full width (7) down into the last dot and does not thin; end put on the dot's middle line (54.6,93.3).
-令 ㇏: marked ^, taken to set off from inside the ㇒ at (52.6,16.6).
-以 ㇀: written as one C, not a straight line: the head (x 10-19) lies flat at y 87-88, about 2 units above the straight line of the rise.
-以 ㇑: info gave the first stroke as ㇑ with a rising tail; written as a plain ㇑ ending on the ㇀ (|), the rise being the second stroke.
-仮 ㇏: the middle of the last third is read from upright cuts only and the end bends flat; could be off by up to 0.6 near x 96.
-他 ㇆: the two corners (90.8,35.2) and (86.2,79.2) show side offsets 1.2-1.5 in tools2, which are the corners themselves; the brush draws the down part thinner than Klee One.
-从 仏 仕 他 付 仙 代 仮 ㇒ heads: first sample is 1.0-1.8 to the side because the head is cut on a slant; start is at the top edge of the ink.

@@ -1,6 +1,0 @@
-爪 4 ㇏: line ends 0.5 short of the ink's tip (checker ok), yet the brush's outline runs about 1.5 past Klee One's tip at the lower right; the brush's end, not the line.
-我 4 ㇀: Klee One's head at the start (x 10 to 16) is nearly level while the body rises; one L through the body's middle puts the round start a little below that head.
-爪 3 ㇑ ^: its top touches the underside of stroke 1 (ink continuous at x 52, gap of 1.5 at x 55); marked as starting inside stroke 1.
-遷 8 ㇒ ^: its head joins the underside of the bottom bar of 覀 (stroke 6); marked as starting inside it.
-遷 14 ㇋: written in the form of 道's ㇋ in the examples (M L L C L C L), as rule 1 gives no form for ㇋.
-泣 6 ㇔: the ink bows about 0.7 to the right; kept as M L, as rule 1 asks for ㇔.

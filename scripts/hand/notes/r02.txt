@@ -1,1 +1,0 @@
-彰 4 ㇒V: its head is 0.2 below the bar's lower edge (ruler at x45: bar 20.8-24.8, dot from 25.0); the checker reads the bar as ink behind the start, the start is kept at the dot's own edge

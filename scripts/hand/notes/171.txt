@@ -1,3 +1,0 @@
-紀 8-9: the head at the upper left of 己's lower part (x54.5 y49) is read as the head of ㇟ (marked h, starting at its top), and ㇐ starts inside it (^); info.mjs gives ㇐ a curved start there instead.
-納 10: the ㇔ inside 内 bows (its ink curves to the right in the middle); as an M L it stays within 0.6 of the middle, but in the picture the outline sits a little right of Klee One's in the middle.
-紛 10: sprawdz.py passed a first version of this ㇒ that lay about 3 to the right of the ink in its middle (only 85-90% were flagged); fixed by eye from the ruler and the picture.

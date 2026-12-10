@@ -1,9 +1,0 @@
-娯 ㇞ (7th): the brush draws blobs left of the first corner and above the second; the line itself follows the ink (tools2 all '.'), kind kept.
-娘 ㇙, 娠 ㇙, 婚 ㇙: Klee One has a spur to the left at the turn (ink to x 44, 52, 42); the corner is put where the two middle lines meet, so the spur is not covered and the brush's pressed corner sits slightly lower-left of the outline.
-娘 ㇕ (5th) marked + and ㇙ (8th) marked h: the ㇙ is the left side of the box and its head shows above the top stroke, though it is written later than ㇕.
-婿 ㇖ (4th) marked | with its hook ending inside the head of ㇑ (5th); ㇑ start left free (its head shows left of the hook, could be v instead).
-娄: info's rough lines were far from Klee One (all in the left half), placement read from the ruler only; the 6th stroke (kind ㇔) is a long right sweep in Klee One, kind kept; ㇒ (8th) marked ^ since no ink shows above the ㇀.
-威 ㇒ (1st) marked h and ㇐ (2nd) ^: the sweep's head shows above the horizontal.
-婚 ㇒ (4th) marked |, ending on the head of ㇙; ㇂ (7th) marked ^ from inside that ㇒.
-婦 ㇖ (8th): the hook tip stops 0.3 above the corner of ㇆, tools2 reports ink ahead of end 6.8 because of that; left free.
-All 女 on the left: tools2 shows -1.0 to -1.8 at the start of ㇀ (slanted cut of the start) and about +1.0 at the tip of ㇛ (round end); left as read from the ruler.

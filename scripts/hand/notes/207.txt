@@ -1,8 +1,0 @@
-豦 all strokes: Klee One has no glyph for 豦 (ruler.py and sprawdz.py fail on it); the stroke data's 豦 is the left part of 劇 (info.mjs gives the same 13 lines as 劇's strokes 1-13), so the lines were read off 劇's ink and checked as 劇 (o/207/r.txt, 0 to fix), never against 豦 itself.
-豦 stroke 6 ㇟: the ink has no hook up at the end; written as down, round corner, level (M L C L), ending level at the ink's tip.
-象 stroke 3 ㇑: info.mjs's line starts at 11.3,41, which is the tail of stroke 1 ㇒; written as the box's left side from inside ㇒1 down (^, head hidden in ㇒1, so not h).
-豕 3, 豚 7, 象 8, 豪 10, 貌 5 ㇁: Klee's hook curves into the heel, so no straight hook fits both rule 6 and the hook's middle; corner set where both pass the checker, the heel still pokes a little under the blue outline.
-豚 stroke 7 ㇁: the body bends left at its foot, so the hook corner is at x 74.8, left of the body's straight middle (76.9).
-豕 6, 豚 10, 象 1 and 11, 豸 1 and 4 ㇒: Klee's head is a narrow point; the brush's slanted start face shows red up-left of it although the line starts at the ink's edge: the brush's fault.
-豕 7, 豚 11, 象 12, 豪 14 ㇏: with the end 0.5 short of the tip the brush's end still passes Klee One's tip by about 1: the brush's fault.
-貝 6 ㇒ and 7 ㇔: Klee's ink there is 7-8 wide, wider than the brush draws; the line is on the ink's middle.

@@ -1,6 +1,0 @@
-啇: Klee One has no glyph (ruler and tools2 fail, the picture shows no real outline); lines are the info layout tidied by hand (㇑ and ㇒ ends put on the strokes they meet, box marks h/+/^ assumed, bottom ㇐ of 口 lengthened to stick out), not read from ink.
-啓 ㇕ (second stroke) and ㇒ (fourth): marked ㇕H and ㇒^ with the ㇒ starting on the ㇕'s middle line; in Klee One the head of ㇒ shows about 1.5 above the ㇕ and the ㇕ begins 1 left of it, so `v` for the ㇒ may be the better mark.
-唾 right inner ㇑ (eighth stroke): it curves left and thins to 2.8 at its foot in Klee One (looks like a ㇒); written as one Q, kind kept, the brush is wider than the ink at the foot.
-喉 ㇒ (eighth stroke): its start is free, 1.5 below the ㇐ above; its tip just touches the long ㇐ below, left as a free end.
-商 ㇔ and 善/喜 ㇔: the dots end touching (within 1) the stroke below; left as free ends; 善 and 喜 dots written as one Q since they bend.
-喉 喚 啓 ㇏: end put at the ink's tip as the brief says; in the picture the brush pokes a little past the outline there.

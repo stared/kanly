@@ -1,8 +1,0 @@
-幹 stroke 13 (㇚): Klee One shows no hook (it is the upright of 干), so I wrote a plain straight line; the brush thins its lower end as if it were a hook.
-幺 stroke 1 (㇜): the second movement in Klee One has its own head sticking out to the left (to x 23) past where the diagonal arrives; the corner is at the meeting of the two middle lines (33.8,48.1), so that head is not covered.
-幺 stroke 2 (㇜): same, the bottom movement's head reaches x 13 while the corner is at 28.8,92.4; its end is marked | on the dot's middle line (the dot is drawn later).
-幕 stroke 3 (㇑): in Klee One it is a leaning, tapering stroke that bends; written as one Q, not a straight line.
-幣 stroke 12 (㇏): its head only touches the right edge of stroke 9 at y 30; left unmarked (free start), could be v.
-幣 strokes 1 and 6: one continuous upright in the ink (x 35.4, y 9 to 60); split at the box top (y 30.1) as | and ^.
-幸 stroke 5 (㇒) and 并 stroke 2 (㇒): marked | as the tip runs into the horizontal below at full thickness; 幸 stroke 4 and 并 stroke 1 (㇔) stop just short and are free.
-幅 stroke 2 (㇆): the hook's tip touches the long upright (stroke 3); left as a free end.

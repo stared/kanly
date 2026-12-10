@@ -1,5 +1,0 @@
-歌 6: FIX "3.2 of ink ahead of the end" left: the ink ahead is the tip of 歌 11 (the ㇒), 0.25 apart from this bar's end at y55; the bar ends in white at x58.5.
-歓 7: FIX "3.5 of ink ahead of the end" left: the ink ahead is the tip of 歓 12 (the ㇒), 0.2 apart from this bar's end at y55; the bar ends in white at x58.5.
-歳 6: Klee One's slanted head at the upper left of 厂 (19,47) is not drawn: the ㇐ starts at the ink's edge on its middle line (20,52.2) and the ㇒ starts inside it; starting the ㇒ at the head put its upper part 2 left of the ink.
-此 6, 武 7, 歳 11: the hook of ㇟/㇂ rises from a rounded heel in Klee One; with a sharp corner set by rule 6 the brush's hook stands about 1.5 left of Klee One's near its foot.
-此 4, 武 6: the brush gives ㇀ a round start that pokes below-left of Klee One's slanted head; the line's start is at the ink's edge.

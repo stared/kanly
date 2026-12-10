@@ -1,2 +1,0 @@
-粦 all strokes: Klee One has no glyph for 粦 (ruler.py and sprawdz.py crash on it), so its lines are from info.mjs, cleaned to the rule shapes and marks but not read off any ink; checked against nothing.
-系 2-3 (㇜): the heads where the brush is pressed anew (after the corner) poke out of Klee One's outline as a lump; the line follows the ink, the head shape is the brush's.

@@ -1,3 +1,0 @@
-电 all strokes: Klee One has no glyph for 电 (ruler.py fails: f.glyph returns None), so there is no ink to read; not written. info.mjs also gives 9 strokes (two stacked boxes and ㇟), not the 5 of 电.
-甶 all strokes: Klee One has no glyph for 甶 (ruler.py fails: f.glyph returns None), so there is no ink to read; not written.
-甬 1 ㇇: its end and the dot's end meet in a V whose ink runs on into the top bar and the middle upright; the end is set where the checker accepts it, which leaves a small gap above the top bar in the picture.

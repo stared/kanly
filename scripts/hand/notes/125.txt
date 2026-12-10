@@ -1,3 +1,0 @@
-次 2 ㇀: the start follows the body's line to the ink's lower edge; Klee One's head turns left to x 6 (a foot the line cannot give), so the brush's round start pokes ~1.5 below the outline there
-欧 4 ㇗: FIX left (corner 5.5 lower): Klee One's upright runs on to y 96.8 as a foot below the bottom bar, whose middle is at y 88.2 from x 19 on; a corner at 93.8 would tilt the bar off its ink, so the corner stays where the two middle lines meet and the foot is not drawn
-機 14 ㇂: rule 1 names no form for ㇂; written as a bowed body and the hook, M C L (like ㇚ with a bowed body)

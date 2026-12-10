@@ -1,6 +1,0 @@
-广 庁: stroke 1 is given as ㇚ but Klee One shows a plain short upright with no hook; kind kept, written as one straight line ending on the horizontal.
-广 庁 広 庄 床 序: the head of ㇒ shows above the left end of the top ㇐ in Klee One, so ㇒ is written with a free start at the top of the ink and ㇐ as ^ setting off from the middle line of ㇒; not sure this is the intended marking (the other reading is ㇐ free, ㇒ ^ or v).
-幻 幼 幽 幾 広: each ㇜ ends on the next stroke (first ㇜ on the second, second ㇜ on the dot), marked |; the corner of ㇜ is put where the two middle lines meet, Klee One's serif to the left of the corner is not followed.
-幾 stroke 9 (㇔ under the ㇐): its start touches the side of ㇒; left unmarked with the start at the edge of ㇒'s ink (tools2 shows 7 of ink ahead of start, which is ㇒).
-序 stroke 5 (㇔): ends against the top of the lower ㇇ where ㇚ sets off, marked | as in 予; the end point is short of that stroke's middle line.
-序 strokes 4 and 6 (㇇): corner points moved in by about 1 from where the two middle lines meet so the brush does not poke out past Klee One's corner.

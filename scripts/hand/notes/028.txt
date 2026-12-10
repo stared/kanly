@@ -1,8 +1,0 @@
-到 ㇜: Klee One's head of the rising leg sticks out left of the corner (to x 11 at y 49); the corner is put where the two middle lines meet (19.5,50.2), so that head is not covered
-刻 ㇜: same, the head of the second leg sticks out up-left of the corner (16..19, 48); first leg written as one Q arc because it bends
-利 ㇔: its start touches the vertical in Klee One; written as a free start beside it, not ^
-刺 ㇔: same as 利, start touches the vertical; written free
-刻 ㇔: its start touches the second ㇒; written free
-刹 ㇏ (strokes 2 and 6): in Klee One both are long dots that stop full, not sweeps that thin; kind kept
-到 ㇀: written as one Q arc, the ink sags about 0.7 below a straight line
-刷 ㇕: marked H (free start at the upper left, ㇒ sets off from its head, ends on the second horizontal which sticks out right)

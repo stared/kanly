@@ -1,4 +1,0 @@
-石砂研砕砲破硝 stroke 3 (left side of the box ㇑): marked ^ not h (rule 8), its head runs into the ink of the ㇒ above; the checker found 1.2-7 of ink behind a free start.
-矯 stroke 8 (㇒ of 夭): its tip touches the raised end of 矢's long bar (stroke 3); marked + and ended on that bar's middle line, the white sliver between them at x42 is under 1 wide.
-矯 stroke 3 (㇐): info.mjs gives a rising end; the ink is a straight bar with a raised blob at its end, written as one L.
-砲 stroke 10 (㇟): Klee One's lower right corner is round, the sharp corner of M L C L L makes the outline poke slightly out of it there.

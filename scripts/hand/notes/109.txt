@@ -1,3 +1,0 @@
-断 7 ㇗: FIX on the corner left: Klee One's upright runs on 8 below the bottom bar (a foot to y101); M L L puts the corner where the bar's middle meets the upright's, so the foot is not drawn
-斿 all: Klee One has no glyph for 斿 (ruler and sprawdz.py fail); lines written by hand: 方 and 𠂉 copied from my 旅 (same parts in Klee One), 子 placed by eye from the fallback outline; unchecked against any ink
-旅 1 ㇚: no hook in the ink (the dot of 方 runs straight into the bar); written as one straight segment ending in the bar

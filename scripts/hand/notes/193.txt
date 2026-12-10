@@ -1,5 +1,0 @@
-薄 6 ㇀: Klee One's head of the rising stroke bulges left to x10 y97, off the straight body; the line starts on the body's line at the ink edge, so the brush's round start pokes below the outline
-薬 10 ㇀: Klee One's head of the rising stroke turns flat to the left (to x12.5 y63.5); a straight line on the body cannot reach it, so the brush's start lies below the head
-藤 3 ㇚: info gives a hook; the ink of this grass stroke ends at x63.6 y29.6 against the head of stroke 12 and shows no hook, so it is written as one bowed run (M Q) with no hook
-藤 18 ㇔: the dot bends flatter towards its tip; a straight M L is up to about 0.6 off its middle near 60% of its length
-藩 6 ㇀: as in 薄 and 薬, the head of the rising stroke bulges left of the straight body; the brush's round start pokes below Klee One's head

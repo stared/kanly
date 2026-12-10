@@ -1,9 +1,0 @@
-倒 ㇜: in Klee One the lower segment has its own slanted head sticking ~6 units left of the corner (to x~32 at y~49); I put the corner where the two middle lines meet (38.2,48.8), so that head is not covered.
-倒 ㇜: end marked as lying on the dot ㇔ (the two inks merge at x~61-66); could be read as a free end at x~66.8.
-倒 ㇑ (7th): kind given is ㇑, ends on the rising ㇀; the machine line had a small hook to the right that Klee One does not show, drawn as a straight line.
-候 ㇒ (6th): its head is free in Klee One (a gap of ~1 under the horizontal, starts at y~40), so no mark although the machine line starts at the horizontal.
-倉 ㇕: marked H (free start, the left ㇒ sets off from its head, ends on the bottom stroke); the bottom stroke sticks out past the right side by only ~0.5-1.
-倉 ㇐ (5th): end marked + ; the ink shows a gap of only ~0.3 before the right side, taken as touching.
-倣 ㇆: start marked ^ as hidden in the ㇒ drawn after it (as 万 in the examples); hook at the bottom comes out a bit thicker than Klee One.
-値 ㇑ (4th): kind ㇑ kept, drawn as a single straight stroke ending on the top of 目; the machine line had extra segments.
-倫 ㇆: hook drawn as a straight last segment; brush makes the bottom corner slightly heavier than Klee One.

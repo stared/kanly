@@ -1,6 +1,0 @@
-𠦝 𡗗 𡰪 𢆉 𧘇 𬀷 all: Klee One has no glyph for these six (ruler.py and sprawdz.py crash on them), so each was written on the ink of a host kanji Klee One has, and checked there: hosts.txt in this directory, 0 to fix (sprawdz.py hosts.txt hosts.json). sprawdz.py on p.txt can only check 𠮟 𦥑.
-𠦝 𡗗 𬀷: the hosts are 乾, 俸 and 傷, whose KanjiVG strokes are identical to the component's (offset 0.0), so the lines sit where KanjiVG puts the component.
-𡰪 𢆉: no host has them where KanjiVG does (best offset 15), so they are 辟's left and lower right at 辟's place: 𡰪 moves about 15 left and 𢆉 about 10 up compared with KanjiVG.
-𧘇: written on 表's bottom at 表's place, larger and higher than in KanjiVG's 睘 (睘 has no Klee One glyph either).
-𧘇 1: in 表 the head of the ㇒ is hidden in the bar above it; with no bar in 𧘇 it gets a free start at the bar's middle line (unmarked; sprawdz would ask for ^ on the host).
-𦥑 1: Klee One has a small point of ink at the upper left (17,35) where the sweep meets the upright; the line ends at the sweep's middle, so the drawing doesn't show that point.

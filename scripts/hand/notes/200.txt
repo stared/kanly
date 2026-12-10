@@ -1,3 +1,0 @@
-角 3: the left side's head merges with stroke 1's ink (no white between), so marked ^ starting on stroke 1's middle line, not h, although the bar 4 also starts at its head; same for 解 3 and 触 3.
-触 12: the ㇀'s round start sticks out below-left of Klee One's slanted head; the line runs through the ink's middle, so this is the brush's start shape.
-託 10, 記 10: the corner of ㇟'s hook is kept left of where the hook's middle meets the level (Klee One rounds that corner, and the checker wants ink beyond it), so the straight hook leans a bit more than the ink's, up to ~0.8 off its middle.

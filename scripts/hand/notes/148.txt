@@ -1,6 +1,0 @@
-球 8 ㇀: written M Q, not M L: the ink bows by about 1 (the head is flatter than the rest), and a straight line leaves the middle by 2 or more.
-琴 4 ㇀: written M Q, not M L, for the same reason: the ink bends from a flat head to a steeper rise.
-玩 珍 珠 班 現 理 球 琴 瑠, stroke 4 ㇀: the brush's start blob pokes out to the lower left of Klee One's head, and the body looks a bit wider than the ink. This is the brush, not the line.
-瑠 8 ㇆: the hook sags between corner and tip. The corner is kept where rule 6 puts it, and the straight hook runs near the edge of the 0.6 band at mid-hook.
-瑠 7 ㇔: the dot bows about 1 to the right. The line is straight per rule 1; its end is kept where the checker passes.
-瑠 5 ㇒ / 6 ㇙: the ㇒'s tip runs just past the ㇙'s head to the left edge, so it is written as a free end. The ㇙ starts inside the ㇒ (^); the head of its second run sticks out at 41.8,55.6.

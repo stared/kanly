@@ -1,5 +1,0 @@
-宓: Klee One has no glyph for it (ruler.py and tools2.py fail on it, the picture shows another font's outline), so no ink could be read; the strokes are the info.mjs layout cleaned to one segment per movement, crown marked as in the other nine (㇑| ㇔h ㇖^), nothing checked against ink.
-宓 ㇃: the hook (84.2,65.1 to 73.2,48.5) is 20 long as in info.mjs, which looks too long for a hook of 必, but there was no ink to correct it by.
-宀 in all ten: ㇔ is marked h and ㇖ ^ because the horizontal sets off inside the dot about 9 below its head, not at the head itself; not sure h is the mark meant for that.
-安 ㇒: KanjiVG starts it above the horizontal with a kink; in Klee One its head is hidden in the horizontal ㇐ (drawn after it), so it is marked ^ and written as one C from the horizontal's middle line.
-定 ㇏: Klee One's end is blunt with a slight upturn; written as one C, last tenth off by about 0.8.

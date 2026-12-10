@@ -1,3 +1,0 @@
-隽 all: Klee One has no glyph for 隽 (ruler.py and sprawdz.py crash on it); its lines are read from Klee One's 携, whose right part is 隽 at the same place KanjiVG puts it, and checked there with sprawdz.py (0 to fix); not checkable as 隽 itself.
-隹 2: info.mjs says ㇚ but Klee One's upright has no hook (only a slight heel); written as a straight M L, and the brush draws it with a lump on the left near y 76 and a thinning foot, as if hooked: the brush's fault.
-隷 14: ㇀ bows clearly in Klee One (flat at its press, then rising steeply), a straight L leaves the ink by up to 2.9; written as one C.

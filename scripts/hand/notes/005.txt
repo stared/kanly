@@ -1,8 +1,0 @@
-业: Klee One has no glyph for it (ruler and tools2 fail); written as the lower five strokes of 並 read from Klee One, unchecked against ink of its own; the two uprights marked | (they end on the bottom stroke), tops free at y 38-39.
-丩: Klee One has no glyph for it; written from the ink of the right part of 叫 in Klee One (same place as info.mjs gives), not checked by tools2; the picture's blue outline for it is another font.
-丩 stroke 1 ㇑: info.mjs's rough line had a turn to the right at the bottom; in 叫 it is a plain upright ending on the rising stroke, written as one segment with |.
-丰 strokes 1-3: kind ㇒ is given, but Klee One shows three level strokes written left to right with a pressed right end (㇐); written left to right along the ink, so the brush thins their right ends where Klee One does not.
-丙 ㇔: in Klee One the dot sets off from inside the ㇒ (thin neck joined to it), so marked ^ and started on the ㇒'s middle line; not sure the brush should hide the head there.
-丘 ㇒: ends on the head of the upright (marked |); the upright's top shows above the join, so the upright is written with a free start and no h.
-丞 ㇁: start left free (head shows left of where the first ㇇ ends on it); the first ㇇ is marked | as ending on it.
-並 two ㇔: started half a width in, so the red head is shorter than Klee One's slanted head at the upper left.

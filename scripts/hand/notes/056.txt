@@ -1,8 +1,0 @@
-夗: Klee One has no glyph (ruler and tools2 fail; the picture's blue outline is a fallback font). The info layout was cramped (夕 squeezed to x 36-66 under y 36), so it is drawn by hand at full size: the 夕 as Klee's left-hand 夕 of 外, the 㔾 after Klee's manner in 犯 (㇆ with hook, ㇟ set off from inside its head). Not checked against ink.
-夢 ㇔h (left dot of 冖): marked h because the ㇖ sets off from its head; start put near the ink's edge (1.2 ahead), between the dot rule and the h rule.
-夢 strokes 2-3 (艹 uprights) and 6-7 (inner uprights of 罒): kinds given as ㇑ though the right 艹 stroke leans like a short ㇒; kept ㇑, straight.
-夢 ㇑ stroke 6: the info line had a stray third point; written as a plain upright between top and bottom of the box.
-夜 ㇔| (dot in 夕): its end is taken to the ㇇ middle line, where the ㇏ also crosses; the junction of the three is crowded.
-夜 ㇏^: start put where the ㇒ of 夕 and the ㇏ middle lines meet (about 51.4,58.6), read by extrapolating the ㇏ through merged ink.
-天 太 夫 夬 夜 ㇏: tools2 is within 0.8 along the line, but in the picture the brush's end is a little fuller above Klee's tip; left to the fitter.
-夬 ㇒: offsets of 0.8 remain around the crossing with the lower ㇐ (ink merged there).

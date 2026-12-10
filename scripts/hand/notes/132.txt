@@ -1,2 +1,0 @@
-all 10, stroke 3 (㇀): start at the ink's edge as sprawdz.py wants; the brush's round start still shows below Klee One's pointed start (brush, not line).
-泡 stroke 5 (㇆): the hook's heel bulges slightly below Klee One's outline although the corner passes the check (0 FIX).

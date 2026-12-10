@@ -1,9 +1,0 @@
-龍 7: info gives ㇕, but Klee One's 月 here has a hook at the foot of the right side (to 28.6,91.4); written as the ink shows, M L L L, so the checker's segment-count FIX stays.
-龍 7: the hook's own middle line meets the body lower (~102.5) than rule 6 allows; the corner is at 101.3 by the rule, so the hook runs about 1 above the ink's middle near the corner.
-龰龶龷𠂇𠂉𠂢𠂤𠔉: Klee One has no glyph for these parts (ruler.py and sprawdz.py fail on them); each was read and checked in a host kanji whose KanjiVG strokes are at the same place: 龰 in 促 (strokes 6-9), 龶 in 晴 (5-8), 龷 in 戴 (9-12), 𠂇 in 友 (1-2), 𠂉 in 乞 (1-2), 𠂢 in 派 (4-9), 𠂤 in 阜 (1-6), 𠔉 in 券 (1-6); 0 to fix there (o/244/t.txt). fixLeft counts only 龍 and 𠂊.
-𠂤: read in 阜 and moved right by 21.2 (y unchanged) to stand where KanjiVG puts 𠂤 (x 52-89).
-龶: read in 晴, whose 龶 lies up to 4.8 from KanjiVG's 龶; kept where 晴 has it.
-龰 1: in 促 the upright starts inside 口's bottom bar (^); 口 is not part of 龰, so standalone it is | only, its start left where it was (44.1), not at an ink edge.
-𠂢 2 and 𠂢 4: the top ㇒ ends at the left ㇒ 2 head and ㇒ 3 ends at the ㇑ 4 head; no stroke starts there, so no h mark was given (rule 7 names only a stroke starting there).
-𠂢 1, 3, 5: the brush's start of these short ㇒ pokes about 1 past Klee One's head at the upper right although the start is at the ink's edge (moving it in gives a start FIX): the brush's head, not the line.
-𠔉 6: KanjiVG's ㇏ starts at the ㇒ with a level leg; in Klee One (券) it starts inside the upper ㇐ at x 59.4 with no ink back to the ㇒, written so (^).

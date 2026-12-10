@@ -1,6 +1,0 @@
-乇: Klee One has no glyph for it (ruler.py and tools2.py fail, the picture shows no real outline); all three strokes are the machine-laid lines tidied by hand, not measured.
-之 stroke 1: kind ㇚ kept, but Klee One shows a plain upright tick with no hook that ends on the horizontal; written as one straight segment with mark |.
-之 ㇏: written as a short level lead-in (L) and then the sweep (C), as its ink shows; ㇇ ends on its head (mark |).
-丹 ㇒: marked h (㇆ sets off from its head, as in 月); its lower bend is within about 0.8 of the ink, not 0.5.
-乃 ㇡: tools2 shows +2.8 at one place near the foot where the downstroke and the hook merge; the picture looks right, the hook's corner may be up to 1 unit off.
-乂: tools2 shows 0.8 off around the crossing for both strokes; the ink of the two merges there, left as it is.

@@ -1,2 +1,0 @@
-絜 all strokes: Klee One has no glyph for 絜 (ruler.py fails, sprawdz.py cannot check it, the picture shows another font); lines written by hand from the stroke positions info.mjs gives, unchecked against ink; checked the other nine only (sprawdz.py p.txt p.json 組経結絞絡給統絵絶)
-絜 2 ㇑: where it ends against the ㇀ (free end at y 47, below it) is a guess with no ink to read

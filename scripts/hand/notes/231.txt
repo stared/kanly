@@ -1,7 +1,0 @@
-陸 5: kind ㇚ but Klee One has no hook; the upright ends inside the bar below it, written as M L with |.
-陸 8: kind ㇟ but Klee One has no hook up at the end of the level leg; written M L C L (down, round corner, level).
-隔 11: kind ㇟ but Klee One shows ㇄ (down, corner, level) with no hook; written M L C L.
-隙 4: kind ㇑ but Klee One has a hook up-left at its foot; written M L L with the hook (the FIX "2 segments" left on purpose).
-随 2: FIX "6.5 of ink ahead" left: the hook's tip is free (gap under 1 to the upright ㇑), the checker sees the upright's ink in line beyond it.
-隅 12, 階 8: the dot ㇔ bows about 1 in Klee One; written as one L through the middle as best a straight line can.
-all 10: the ㇒ heads (険 4, 隊 5 and 11, 階 6, 隙 5) in Klee One swell to the right at the top; the brush's head sits left of them in the first tenth.

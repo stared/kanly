@@ -1,6 +1,0 @@
-弧 7 ㇀: the ink bows (about 1.5 below the chord at a third of its length), so it is one Q, not an L.
-弱 5 ㇀ and 弱 10 ㇀: the brush is pressed at the start and the stroke bends upward; written as one Q, not an L.
-強 10 ㇀: the ink sags about 1 under the chord, so it is one Q, not an L; it ends on the middle of the dot (stroke 11), marked |, though its ink reaches about the dot's right edge.
-強 11 ㇔ and 弾 4 ㇔: the dot curves (up to 1.9 off the chord), so it is one Q, not an L.
-弧 3, 弱 3/8, 張 3, 強 3, 弾 3, 弯 9 ㇉: the down stroke's head shows above the bar's left end, so ㇉ is h and the bar ^ starts on its middle line; in the same way 彦 6 ㇒ is h and the bar 5 is ^.
-弧 4 ㇒: it ends at the head of stroke 5, marked | on that stroke's middle line; stroke 5 has no mark, since the other stroke ends at its head rather than starting there.

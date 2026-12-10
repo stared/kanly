@@ -1,7 +1,0 @@
-展 ㇙ (stroke 8): Klee One draws the rising hook as a long bar that starts 16 units left of the upright (ink from x 23.5 to 63 at y 99..89); written as upright + hook from the corner (40.4,97), so the left tail of the bar is not covered
-展 ㇐ (stroke 7): its left end touches the ㇒ of 尸 with no gap; marked ^ and started at the middle of ㇒ (in 居 and 屏 the same bar is free, with a gap)
-屋 ㇜ (stroke 5): Klee One's turn has a pointed tip to the left of the corner (ink to x 32 at y 66); corner put at (40.3,68.3) where the two middle lines meet, the tip is left to the brush
-尿 ㇏ (stroke 7): marked ^, started at the middle of ㇚ (62,52.3); its head is hidden in the upright but the upper edge may show beside it
-屈 ㇄ (strokes 5 and 7): Klee One has a blob at the lower-left corner sticking out left and down by about 1.5; corner kept where the middle lines meet
-all ten, 尸 ㇕ (stroke 1): marked H (the ㇒ sets off from its head, it ends on ㇐ whose right end sticks out); the head has a horn up-left in Klee One that tools2 shows as 1..2.8 off at the first place
-属 ㇀ (stroke 11): its head is rounder and higher than a straight line gives; first place 2.0 off before the last change, written as one shallow arc (Q) from (40,92.6)

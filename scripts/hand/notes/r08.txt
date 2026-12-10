@@ -1,2 +1,0 @@
-戋, all 6 strokes: Klee One has no glyph for 戋 (ruler.py and sprawdz.py crash on it), so there is no ink to read; lines written by eye from info.mjs's layout (3 bars) with the ㇂ ㇒ ㇔ shaped like Klee One's 戈; sprawdz.py run on the other nine only; the picture's blue is a fallback outline with 2 bars, not Klee One
-懲, stroke 10 ㇀: Klee One's head is a thin point at x34 above the middle line; the start is at the ink's edge, but the brush's round start pokes out below-left of the outline there (brush, not line)

@@ -1,8 +1,0 @@
-喿: Klee One has no glyph for it (ruler.py and tools2.py fail, the picture shows a fallback font), so nothing could be measured; the machine layout sat off-centre (x 27..105, as the right side of 操), I wrote it centred on x 54.4 and 1.15 times wider, by eye, unchecked against any ink.
-喪 ㇙: in Klee One the rising part starts left of the upright (ink from x 14 to 33 at y 100, a foot left of the corner); as one ㇙ with the corner at 31.5,98 that foot is not covered.
-嘆 ㇒ (12th): the ink runs straight down to y 76 and only then sweeps; one C was off by 1.5, so it is two C segments joined smoothly at 64.8,76.5.
-喝 ㇒ (8th): marked ^ from the bottom stroke of 日; the ink there is thin (4.0) and may be a free start touching it.
-喝 日 and 嗅 自: lower right corner read as the bottom stroke sticking out past the right side (bottom ^, ㇕ +); in 喝 it is a small flare (to x 91), not sure which stroke it belongs to.
-喩 ㇒ (4th): Klee One's top belongs to ㇏ (it starts at 58,11); ㇒ is marked ^ setting off from inside ㇏ at 65.3,17.4.
-喫 ㇆ (8th): starts free at 68.8,23.9 touching the right end of the first ㇐ (68.4); its head is thin and might be meant as hidden.
-喬 ㇑h (5th, upper 口): its head lies in the ㇒ that passes there; left as h, could be v.

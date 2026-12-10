@@ -1,6 +1,0 @@
-敫 all strokes: Klee One has no 敫 (ruler.py and sprawdz.py crash on it, the picture shows another font), so it is written without ink to read: 白 as a box like 敗's 貝, 方 and 攵 copied from my 敖; nothing checked. sprawdz.py was run on the other nine.
-敢 2 ㇑: info.mjs gives a leg to (43.2,33.1) that the ink does not have; written as one upright from the top bar into the third bar (+).
-敢 4 ㇑: info.mjs starts it under the third bar; in the ink it runs from inside that bar down into the ㇀, so it is + with both ends on those middle lines.
-敝 1 ㇑: info.mjs gives a leg back to (12.6,42.7) that the ink does not have; written as an upright ending in the bar of the 冂 (|).
-敬 3 ㇑: the ink bows 1.3 off a straight line (top leans right, foot sweeps left), so it is one Q, not an L.
-教 7, 敢 7, 数 9 ㇀: Klee One's head curls up at the start, so a straight line cannot run through it; the start sits on the line through the rest, and the brush's round start shows a little below Klee One's head.
