@@ -28,6 +28,9 @@ export function useDrawing(el: string): Drawing | null | undefined {
 const viewBox = (g: Drawing) => g.box ? g.box.join(' ') + ' ' + g.box[2] : '0 0 109 109'
 // a path may open with a relative m (頃, 慣, 貫...): at the start it means the same as M
 const start = (d: string) => d.match(/^[Mm]\s*(-?[\d.]+)[ ,](-?[\d.]+)/)!.slice(1).map(Number)
+/** The parts of a stroke the brush draws one after another: one, or two where it is pressed anew behind a corner
+ * (氏, 糸: the path has a second M). Each is a line of its own in the animation: in one path all would move at once. */
+const runs = (d: string) => d.split(/(?=M)/).map(r => r.trim()).filter(Boolean)
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 const shapes = (g: Drawing) => g.d.map((d, i) => outline(d, g.t[i], g.w, g.e[i]))
 /** What a line drawn over a stroke has to cover to show all of it (the animation): the widest it gets, and the
@@ -68,7 +71,7 @@ export function Animated({ el, className }: { el: string; className?: string }) 
     <svg ref={ref} className={'drawn ' + (className ?? '')} viewBox={viewBox(g)} onClick={() => { track('replay', { el }); setRun(run + 1) }} role="img" aria-label={`${el}, drawn stroke by stroke; click to replay`}>
       <defs>{shapes(g).map((s, i) => <clipPath key={i} id={name + i}><path d={s} /></clipPath>)}</defs>
       {shapes(g).map((s, i) => <path key={'g' + i} className="ghost" d={s} />)}
-      {g.d.map((d, i) => <path key={'i' + i + '-' + run} className="ink" d={d} strokeWidth={widest(g) + 2} clipPath={`url(#${name + i})`} />)}
+      {g.d.flatMap((d, i) => runs(d).map((r, j) => <path key={'i' + i + '-' + j + '-' + run} className="ink" d={r} strokeWidth={widest(g) + 2} clipPath={`url(#${name + i})`} />))}
     </svg>
   )
 }
